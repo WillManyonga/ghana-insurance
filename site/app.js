@@ -30,9 +30,9 @@ function ratio(g, c, p, l = TL(g), r = $("rat").value) {
   const cl = get(g, c, p, l, "claims"), d = nep(g, c, p, l);
   if (r === "glr") { const gc = get(g, c, p, l, "gross_claims"), gp = get(g, c, p, l, "gross_premium"); return gc != null && gp > 0 ? gc / gp : null }
   if (r === "ces") { const x = get(g, c, p, l, "ceded_premium"), gp = get(g, c, p, l, "gross_premium"); return x != null && gp > 0 ? x / gp : null }
-  if (r === "np") { const x = get(g, c, p, l, "profit_after_tax"), gp = get(g, c, p, l, "gross_premium"); return x != null && gp > 0 ? x / gp : null }
+  if (r === "np") { const x = get(g, c, p, l, "profit_after_tax"), gp = get(g, c, p, l, "gross_premium") ?? get(g, c, p, l, "insurance_revenue"); return x != null && gp > 0 ? x / gp : null }
   if (r === "lr") return cl != null && d > 0 ? cl / d : null;
-  if (r === "rlr") { const n = get(g, c, p, l, "net_premium"); return cl != null && n > 0 ? cl / n : null }
+  if (r === "rlr") { const n = get(g, c, p, l, "net_premium") ?? ((D.gross_base || []).includes(g) ? get(g, c, p, l, "gross_premium") : null); return cl != null && n > 0 ? cl / n : null }
   if (r === "xr") { const x = costs(g, c, p, l); return x != null && d > 0 ? x / d : null }
   if (r === "cr") { const x = costs(g, c, p, l); return x != null && cl != null && d > 0 ? (cl + x) / d : null }
   if (r === "pm") { const pb = get(g, c, p, l, "profit_before_tax"), gw = get(g, c, p, l, "gross_premium") ?? get(g, c, p, l, "insurance_revenue"); return pb != null && gw > 0 ? pb / gw : null }
@@ -199,7 +199,12 @@ fetch("data/explorer.json").then(r => r.json()).then(d => {
   $("seg").innerHTML = d.segments.map(g => `<option value="${g}">${d.segment_labels[g]}</option>`).join("");
   $("per").innerHTML = d.periods.slice().reverse().map(q => `<option value="${q}">${plabel(q)}</option>`).join(""); $("per").value = AN().at(-1);
   for (const o of [...$("rat").options]) if (!has(o.value)) o.remove();
-  ["seg", "per", "cmp", "rat", "pco"].forEach(id => $(id).onchange = render); $("ins").onchange = () => { if ($("ins").value) $("pco").value = $("ins").value; render() };
+  const fit = () => {  // open each segment on a ratio that has figures, by line if possible
+    const g = seg(), ok = r => { const ls = D.lines.filter(l => l !== TL(g)), ps = AN().slice(-3); return ps.some(p => ls.some(l => ratio(g, null, p, l, r) != null)) ? 2 : ps.some(p => ratio(g, null, p, TL(g), r) != null) ? 1 : 0 };
+    const os = [...$("rat").options].map(o => o.value).filter(r => ["glr", "rlr", "lr"].includes(r)).map(r => [ok(r), r]).sort((a, b) => b[0] - a[0]);
+    if (os.length && os[0][0] > ok($("rat").value)) $("rat").value = os[0][1];
+  };
+  ["per", "cmp", "rat", "pco"].forEach(id => $(id).onchange = render); $("seg").onchange = () => { fit(); render() }; fit(); $("ins").onchange = () => { if ($("ins").value) $("pco").value = $("ins").value; render() };
   document.querySelectorAll("#tabs button").forEach(b => b.onclick = () => { go(b.dataset.tab); render() });
   matchMedia("(prefers-color-scheme: dark)").addEventListener("change", render);
   new MutationObserver(render).observe(document.documentElement, { attributes: true, attributeFilter: ["data-theme"] });
