@@ -1,0 +1,4 @@
+kind,year,quarter,status,path,bytes,sha256,url
+life_market_report,2026,3,ok,life_2026_Q3.xlsx,486839,d4d43d132d9c76ce15007a9902c54fe430e5d10ec31aee8105702312791e061b,https://nic.gov.gh/media/reports
+nonlife_market_report,2026,3,ok,nonlife_2026_Q3.xlsx,579118,d1079e6517cbb61f64b4b43503098e9ac5e665621b17aa09af835ab8976f11f0,https://nic.gov.gh/media/reports
+annual_report,2020,,ok,annual_report_2020.pdf,9113218,a722530fbecf19292fba95b077bc9128b8dbe9ce2d680e8f5815c9ff458d9706,https://fair1964.org/sites/default/files/2023-08/GHANA%202020%20ANNUAL%20INSURACNE%20REPORT.pdf

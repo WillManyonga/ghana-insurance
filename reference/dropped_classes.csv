@@ -1,0 +1,10 @@
+segment,year,quarter,insurer,sum_of_classes,printed_total
+life,2022,1,Enterprise Life Assurance Company Limited,787670987,169836545
+life,2022,1,Ghana Life Insurance Company,88207059,4305531
+life,2022,1,Glico Life Insurance Company Limited,155163073,48377715
+life,2022,3,Enterprise Life Assurance Company Limited,1160610981,537500394
+life,2022,3,Ghana Life Insurance Company,88445214,12718543
+life,2022,3,Ghana Union Assurance Life Company Limited,0,48015000
+life,2022,3,Glico Life Insurance Company Limited,197930389,147360966
+non_life,2021,3,Phoenix Insurance Company Limited,65215933,70465927
+non_life,2025,3,Quality Insurance Company Limited,76499123,95347477

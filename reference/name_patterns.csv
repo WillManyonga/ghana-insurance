@@ -1,0 +1,60 @@
+order,pattern,company_id,valid_from,valid_to,notes
+10,^A PLUS LIFE GH$,a_plus_life_gh,,,ids are resolved in tools/build_figures.py
+20,^AFRICA LIFE GH$,africa_life_gh,,,ids are resolved in tools/build_figures.py
+30,^ALLIANZ LIFE GH$,allianz_life_gh,,,ids are resolved in tools/build_figures.py
+40,^ASTER LIFE GH$,aster_life_gh,,,ids are resolved in tools/build_figures.py
+50,^AVANCE LIFE GH$,avance_life_gh,,,ids are resolved in tools/build_figures.py
+60,^BEIGE ASSURE LIFE GH$,beige_assure_life_gh,,,ids are resolved in tools/build_figures.py
+70,^EMPLE LIFE GH$,emple_life_gh,,,ids are resolved in tools/build_figures.py
+80,^ENTERPRISE LIFE GH$,enterprise_life_gh,,,ids are resolved in tools/build_figures.py
+90,^ESICH LIFE GH$,esich_life_gh,,,ids are resolved in tools/build_figures.py
+100,^EXCEED LIFE GH$,exceed_life_gh,,,ids are resolved in tools/build_figures.py
+110,^FIRST LIFE GH$,first_life_gh,,,ids are resolved in tools/build_figures.py
+120,^GHANALIFE LIFE GH$,ghanalife_life_gh,,,ids are resolved in tools/build_figures.py
+130,^GHANA UNION LIFE GH$,ghana_union_life_gh,,,ids are resolved in tools/build_figures.py
+140,^GLICO LIFE GH$,glico_life_gh,,,ids are resolved in tools/build_figures.py
+150,^HOLLARD LIFE GH$,hollard_life_gh,,,ids are resolved in tools/build_figures.py
+160,^IMPACT LIFE GH$,impact_life_gh,,,ids are resolved in tools/build_figures.py
+170,^MILIFE LIFE GH$,milife_life_gh,,,ids are resolved in tools/build_figures.py
+180,^OLD MUTUAL LIFE GH$,old_mutual_life_gh,,,ids are resolved in tools/build_figures.py
+190,^PHOENIX LIFE GH$,phoenix_life_gh,,,ids are resolved in tools/build_figures.py
+200,^PINNACLE LIFE GH$,pinnacle_life_gh,,,ids are resolved in tools/build_figures.py
+210,^PRUDENTIAL LIFE GH$,prudential_life_gh,,,ids are resolved in tools/build_figures.py
+220,^QUALITY LIFE GH$,quality_life_gh,,,ids are resolved in tools/build_figures.py
+230,^SANLAMALLIANZ LIFE GH$,sanlamallianz_life_gh,,,ids are resolved in tools/build_figures.py
+240,^SIC LIFE GH$,sic_life_gh,,,ids are resolved in tools/build_figures.py
+250,^STARLIFE LIFE GH$,starlife_life_gh,,,ids are resolved in tools/build_figures.py
+260,^UNIQUE LIFE GH$,unique_life_gh,,,ids are resolved in tools/build_figures.py
+270,^VANGUARD LIFE GH$,vanguard_life_gh,,,ids are resolved in tools/build_figures.py
+280,^ACTIVA GENERAL GH$,activa_general_gh,,,ids are resolved in tools/build_figures.py
+290,^ALLIANZ GENERAL GH$,allianz_general_gh,,,ids are resolved in tools/build_figures.py
+300,^BEDROCK GENERAL GH$,bedrock_general_gh,,,ids are resolved in tools/build_figures.py
+310,^BEST GENERAL GH$,best_general_gh,,,ids are resolved in tools/build_figures.py
+320,^CORONATION GENERAL GH$,coronation_general_gh,,,ids are resolved in tools/build_figures.py
+330,^DONEWELL GENERAL GH$,donewell_general_gh,,,ids are resolved in tools/build_figures.py
+340,^ENTERPRISE GENERAL GH$,enterprise_general_gh,,,ids are resolved in tools/build_figures.py
+350,^GHANA UNION GENERAL GH$,ghana_union_general_gh,,,ids are resolved in tools/build_figures.py
+360,^GLICO GENERAL GH$,glico_general_gh,,,ids are resolved in tools/build_figures.py
+370,^GN GENERAL GH$,gn_general_gh,,,ids are resolved in tools/build_figures.py
+380,^HERITAGE GENERAL GH$,heritage_general_gh,,,ids are resolved in tools/build_figures.py
+390,^HOLLARD GENERAL GH$,hollard_general_gh,,,ids are resolved in tools/build_figures.py
+400,^IMPERIAL GENERAL GH$,imperial_general_gh,,,ids are resolved in tools/build_figures.py
+410,^LOYALTY GENERAL GH$,loyalty_general_gh,,,ids are resolved in tools/build_figures.py
+420,^MILLENNIUM GENERAL GH$,millennium_general_gh,,,ids are resolved in tools/build_figures.py
+430,^MULTI GENERAL GH$,multi_general_gh,,,ids are resolved in tools/build_figures.py
+440,^NEM GENERAL GH$,nem_general_gh,,,ids are resolved in tools/build_figures.py
+450,^NSIA GENERAL GH$,nsia_general_gh,,,ids are resolved in tools/build_figures.py
+460,^PHOENIX GENERAL GH$,phoenix_general_gh,,,ids are resolved in tools/build_figures.py
+470,^PRIME GENERAL GH$,prime_general_gh,,,ids are resolved in tools/build_figures.py
+480,^PRIORITY GENERAL GH$,priority_general_gh,,,ids are resolved in tools/build_figures.py
+490,^PROVIDENT GENERAL GH$,provident_general_gh,,,ids are resolved in tools/build_figures.py
+500,^QUALITY GENERAL GH$,quality_general_gh,,,ids are resolved in tools/build_figures.py
+510,^REGENCY GENERAL GH$,regency_general_gh,,,ids are resolved in tools/build_figures.py
+520,^REGENCYNEM GENERAL GH$,regencynem_general_gh,,,ids are resolved in tools/build_figures.py
+530,^SANLAMALLIANZ GENERAL GH$,sanlamallianz_general_gh,,,ids are resolved in tools/build_figures.py
+540,^SERENE GENERAL GH$,serene_general_gh,,,ids are resolved in tools/build_figures.py
+550,^SIC GENERAL GH$,sic_general_gh,,,ids are resolved in tools/build_figures.py
+560,^STAR GENERAL GH$,star_general_gh,,,ids are resolved in tools/build_figures.py
+570,^SUNU GENERAL GH$,sunu_general_gh,,,ids are resolved in tools/build_figures.py
+580,^UNIQUE GENERAL GH$,unique_general_gh,,,ids are resolved in tools/build_figures.py
+590,^VANGUARD GENERAL GH$,vanguard_general_gh,,,ids are resolved in tools/build_figures.py

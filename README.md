@@ -1,0 +1,58 @@
+# Ghana insurance data
+
+Ghana's life and non-life insurers, from the quarterly returns published by the National Insurance Commission (NIC). Part of a set of country repositories that share one structure with the Kenya data.
+
+**Explorer:** https://claude.ai/artifact/LuV5uZM7qyncQBAEDCDgkd
+
+## What is here
+
+NIC's market report workbooks for Q3 2026 (life and non-life). Each holds one sheet per quarter since Q1 2013, by insurer: premium, claims or benefits, expenses, commission, assets, and from 2021 premium by class, investment income and profit. The 2020 annual report adds market premium for 2010 to 2012 and profit by insurer for 2016 to 2020.
+
+22,178 values on standard lines, 59 insurers, 2010 to 2026.
+
+| File | What it is |
+|---|---|
+| `reference/figures.csv` | Every figure taken from the reports, with file, page and table |
+| `data/processed/life_consolidated.xlsx` | Everything for Excel |
+| `data/processed/life_annual_by_company.csv` | Per insurer, year and line: premium, claims, ratios, share, rank |
+| `data/processed/life_market_by_line.csv` | The market per year and line |
+| `data/processed/life_standard.csv.gz` | Every value on standard lines, in local currency and US$ |
+| `data/raw/` | The source reports, with links and checksums in `manifest.csv` |
+| `validation/` | Checks and coverage |
+
+File names keep the `life_` prefix used in the Kenya repository; the `line` column gives the segment (`nl_` = non-life).
+
+## Read this before using the data
+
+- Source: NIC's market report workbooks for Q3 2026, which hold every quarter since Q1 2013 by insurer. NIC says the returns are unaudited. Market premium for 2010 to 2012 and profit by insurer for 2016 to 2020 come from its 2020 annual report.
+- Quarters are year to date: Q3 2026 is January to September.
+- IFRS 17: from 2024 NIC prints insurance revenue, not gross premium, and incurred claims before reinsurance recoveries. Premium, claims and ratios before and after 2024 are not comparable. Life revenue leaves out savings deposits.
+- Life claims to 2023 are all net benefits paid to policyholders, including maturities and surrenders, so the life ratio is a benefits ratio, not a risk loss ratio. NIC does not print claims by class, so a group risk loss ratio cannot be worked out.
+- Life classes by insurer start in 2021. Universal, unit-linked, term, whole life, endowment, critical illness and disability products are grouped as individual life; group life and credit life are separate.
+- Life net premium is left out: NIC prints it for 2019 and 2020 only, and for many insurers it is risk premium only. Life ratios divide by gross premium.
+- Life commission for the full year 2021 is left out: that column in NIC's sheet does not match its own total. In nine other cases an insurer's classes contradict its total and the classes were left out (reference/dropped_classes.csv).
+- Commission from 2024 is acquisition cash flow, and management expenses are the non-attributable expenses.
+- Not every insurer files every quarter. SIC Life, Hollard Life and Vanguard Life have no Q4 2024 return, so life totals for 2024 are too low. The full list is in reference/no_year_end_return.csv.
+- 2015 life totals include about GHS 30m that no listed insurer explains: Metropolitan Life is missing from those four sheets.
+- The Ghana Oil and Gas Insurance Pool (GHS 248m in 2020) is in NIC's annual report but not in the quarterly workbooks, so it is in the 2010 to 2012 totals only.
+- Renamed insurers are one line. NIC's own tables confirm GN to Aster and Donewell to Pinnacle; UT to miLife, Capital Express to Exceed and Metropolitan to Emple are inferred from the order of the tables.
+
+## Checks
+
+| Check | Pass |
+|---|---|
+| Classes add up to the insurer's or market's total | 919 of 923 |
+| Insurers or classes add up to the printed total | 998 of 1020 |
+
+The totals that miss are NIC's own: the 2015 life sheets leave out an insurer that is in the total, Q3 2017 leaves one out of the total, and Q2 2018 expenses do not add up. `reference/audited_vs_quarterly_premium_ghs_m.csv` compares year-end premium with the 2020 annual report. It also shows that the annual report's table 13 has the 2020 figures of Glico Life, GN Life and Ghana Union Life in the wrong rows.
+
+## Rebuild
+
+```bash
+pip install -r requirements.txt
+python tools/build_figures.py   # reads data/raw into reference/figures.csv (needs poppler-utils)
+./run_all.sh                    # figures.csv to all outputs
+python -m pytest -q tests
+```
+
+To add a report: put it in `data/raw/`, add its tables to `tools/build_figures.py`, and run the three commands. Figures are the regulator's; check them against the source page before relying on one.

@@ -1,0 +1,14 @@
+effective_date,event_type,from_company_id,to_company_id,stream_id,description,source_url
+2022,rename,sanlamallianz_life_gh,sanlamallianz_life_gh,sanlamallianz_life_gh,"Saham Life becomes Sanlam Life (Q4 2022), then SanlamAllianz Life (Q3 2024)",NIC quarterly market report workbook
+2022,rename,sanlamallianz_general_gh,sanlamallianz_general_gh,sanlamallianz_general_gh,"Saham Insurance becomes Sanlam Insurance (Q4 2022), then SanlamAllianz Insurance (Q3 2024)",NIC quarterly market report workbook
+2021,rename,coronation_general_gh,coronation_general_gh,coronation_general_gh,Wapic Insurance becomes Coronation Insurance,NIC quarterly market report workbook
+2018,rename,sunu_general_gh,sunu_general_gh,sunu_general_gh,Equity Assurance becomes Sunu Assurance (the tables switch between Q4 2018 and Q2 2019),NIC quarterly market report workbook
+2019,rename,milife_life_gh,milife_life_gh,milife_life_gh,UT Life is replaced in the tables by miLife (to confirm),NIC quarterly market report workbook
+2018,rename,exceed_life_gh,exceed_life_gh,exceed_life_gh,Capital Express is replaced in the tables by Exceed Life (to confirm),NIC quarterly market report workbook
+2025,rename,aster_life_gh,aster_life_gh,aster_life_gh,"GN Life renamed Aster Life, as printed by NIC",NIC quarterly market report workbook
+2025,rename,pinnacle_life_gh,pinnacle_life_gh,pinnacle_life_gh,"Donewell Life renamed Pinnacle Life, as printed by NIC",NIC quarterly market report workbook
+2025,rename,emple_life_gh,emple_life_gh,emple_life_gh,Metropolitan Life is replaced in the tables by Emple Life in Q4 2025 (to confirm),NIC quarterly market report workbook
+2016,merger,regency_general_gh,regencynem_general_gh,regencynem_general_gh,RegencyNem appears in Q2 2016 as Regency and NEM stop reporting,NIC quarterly market report workbook
+2016,merger,nem_general_gh,regencynem_general_gh,regencynem_general_gh,RegencyNem appears in Q2 2016 as Regency and NEM stop reporting,NIC quarterly market report workbook
+2024,merger,allianz_life_gh,sanlamallianz_life_gh,sanlamallianz_life_gh,Allianz Life's last figures are for 2023; SanlamAllianz Life appears in Q3 2024,NIC quarterly market report workbook
+2024,merger,allianz_general_gh,sanlamallianz_general_gh,sanlamallianz_general_gh,Allianz Insurance's last figures are for Q2 2024; SanlamAllianz Insurance appears in Q3 2024,NIC quarterly market report workbook

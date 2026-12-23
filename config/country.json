@@ -1,0 +1,57 @@
+{
+  "name": "Ghana",
+  "iso3": "GHA",
+  "regulator": "National Insurance Commission (NIC)",
+  "regulator_url": "https://nic.gov.gh",
+  "currency": "GHS",
+  "unit_multiplier": 1,
+  "strict": true,
+  "highlight_company": "sanlamallianz_life_gh",
+  "detail_lines": [],
+  "line_labels": {
+    "credit_life": "Credit life",
+    "nl_bonds": "Bonds and financial guarantees",
+    "nl_accident": "Accident, travel, health and medical",
+    "nl_liability": "Liability, indemnity and workers' compensation",
+    "nl_other": "Other and microinsurance",
+    "other_life": "Other approved products and microinsurance"
+  },
+  "source_label": "NIC's quarterly market report workbooks (life and non-life) and its 2020 annual report",
+  "amounts_note": "As printed by NIC. Quarterly returns are unaudited.",
+  "notes": [
+    "Source: NIC's market report workbooks for Q3 2026, which hold every quarter since Q1 2013 by insurer. NIC says the returns are unaudited. Market premium for 2010 to 2012 and profit by insurer for 2016 to 2020 come from its 2020 annual report.",
+    "Quarters are year to date: Q3 2026 is January to September.",
+    "IFRS 17: from 2024 NIC prints insurance revenue, not gross premium, and incurred claims before reinsurance recoveries. Premium, claims and ratios before and after 2024 are not comparable. Life revenue leaves out savings deposits.",
+    "Life claims to 2023 are all net benefits paid to policyholders, including maturities and surrenders, so the life ratio is a benefits ratio, not a risk loss ratio. NIC does not print claims by class, so a group risk loss ratio cannot be worked out.",
+    "Life classes by insurer start in 2021. Universal, unit-linked, term, whole life, endowment, critical illness and disability products are grouped as individual life; group life and credit life are separate.",
+    "Life net premium is left out: NIC prints it for 2019 and 2020 only, and for many insurers it is risk premium only. Life ratios divide by gross premium.",
+    "Life commission for the full year 2021 is left out: that column in NIC's sheet does not match its own total. In nine other cases an insurer's classes contradict its total and the classes were left out (reference/dropped_classes.csv).",
+    "Commission from 2024 is acquisition cash flow, and management expenses are the non-attributable expenses.",
+    "Not every insurer files every quarter. SIC Life, Hollard Life and Vanguard Life have no Q4 2024 return, so life totals for 2024 are too low. The full list is in reference/no_year_end_return.csv.",
+    "2015 life totals include about GHS 30m that no listed insurer explains: Metropolitan Life is missing from those four sheets.",
+    "The Ghana Oil and Gas Insurance Pool (GHS 248m in 2020) is in NIC's annual report but not in the quarterly workbooks, so it is in the 2010 to 2012 totals only.",
+    "Renamed insurers are one line. NIC's own tables confirm GN to Aster and Donewell to Pinnacle; UT to miLife, Capital Express to Exceed and Metropolitan to Emple are inferred from the order of the tables."
+  ],
+  "coverage": [
+    "Life (27 insurers) and non-life (32 insurers): every quarter from Q1 2013 to Q3 2026. Classes by insurer from Q1 2021."
+  ],
+  "known_exceptions": [
+    "splits: hollard_life_gh: life lines 2022Q1",
+    "splits: millennium_general_gh: non-life lines 2025Q3",
+    "splits: old_mutual_life_gh: life lines 2022Q1",
+    "splits: prime_general_gh: non-life lines 2025Q3",
+    "totals: life | total | claims | 2015",
+    "totals: life | total | claims | 2017",
+    "totals: life | total | gross_premium | 2015",
+    "totals: life | total | gross_premium | 2017",
+    "totals: life | total | management_expenses | 2015",
+    "totals: life | total | management_expenses | 2017",
+    "totals: life | total | management_expenses | 2018",
+    "totals: life | total | total_assets | 2015",
+    "totals: life | total | total_assets | 2017",
+    "totals: non_life | nl_total | profit_after_tax | 2020"
+  ],
+  "gross_base": [
+    "life"
+  ]
+}

@@ -1,0 +1,7 @@
+company_id,year,quarter,line,measure,value
+enterprise_general_gh,2021,4,nl_total,gross_premium,335170338
+enterprise_general_gh,2021,4,nl_motor,gross_premium,168417686
+starlife_life_gh,2026,3,total,insurance_revenue,522320640.61
+sic_life_gh,2021,4,group_life,gross_premium,16478587
+vanguard_general_gh,2013,4,nl_total,gross_premium,53105853
+glico_life_gh,2026,3,group_life,insurance_revenue,61821876
