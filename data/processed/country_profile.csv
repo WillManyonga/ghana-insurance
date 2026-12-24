@@ -1,0 +1,658 @@
+country,year,segment,row_type,name,basis,currency,local_m,usd_m,lcu_per_usd,market_share
+Ghana,2010,Non-life,total,Total,gross_premium,GHS,271.0,189.5127,1.429983,
+Ghana,2010,Life,total,Total,gross_premium,GHS,187.0,130.7708,1.429983,
+Ghana,2011,Non-life,total,Total,gross_premium,GHS,358.0,235.4295,1.520625,
+Ghana,2011,Life,total,Total,gross_premium,GHS,270.0,177.5586,1.520625,
+Ghana,2012,Non-life,total,Total,gross_premium,GHS,495.0,271.2526,1.824867,
+Ghana,2012,Life,total,Total,gross_premium,GHS,356.0,195.0827,1.824867,
+Ghana,2013,Non-life,total,Total,gross_premium,GHS,572.634,289.012,1.98135,
+Ghana,2013,Non-life,insurer,SIC Insurance,gross_premium,GHS,111.8242,56.4384,1.98135,0.19528
+Ghana,2013,Non-life,insurer,Enterprise,gross_premium,GHS,61.3299,30.9536,1.98135,0.107101
+Ghana,2013,Non-life,insurer,Star Assurance,gross_premium,GHS,57.0059,28.7712,1.98135,0.09955
+Ghana,2013,Non-life,insurer,Hollard,gross_premium,GHS,53.8996,27.2035,1.98135,0.094126
+Ghana,2013,Non-life,insurer,Vanguard Assurance,gross_premium,GHS,53.1059,26.8029,1.98135,0.09274
+Ghana,2013,Non-life,insurer,Glico General,gross_premium,GHS,39.6917,20.0327,1.98135,0.069314
+Ghana,2013,Non-life,insurer,Phoenix,gross_premium,GHS,24.2963,12.2625,1.98135,0.042429
+Ghana,2013,Non-life,insurer,Ghana Union Assurance,gross_premium,GHS,21.9078,11.057,1.98135,0.038258
+Ghana,2013,Non-life,insurer,Activa,gross_premium,GHS,21.7583,10.9816,1.98135,0.037997
+Ghana,2013,Non-life,insurer,Quality,gross_premium,GHS,16.9444,8.5519,1.98135,0.02959
+Ghana,2013,Non-life,insurer,Allianz Insurance (to 2024),gross_premium,GHS,16.6661,8.4115,1.98135,0.029104
+Ghana,2013,Non-life,insurer,Donewell,gross_premium,GHS,14.57,7.3536,1.98135,0.025444
+Ghana,2013,Non-life,insurer,Sunu (formerly Equity Assurance),gross_premium,GHS,12.6086,6.3636,1.98135,0.022019
+Ghana,2013,Non-life,insurer,Provident,gross_premium,GHS,9.7938,4.943,1.98135,0.017103
+Ghana,2013,Non-life,insurer,Regency (to 2016),gross_premium,GHS,8.378,4.2284,1.98135,0.014631
+Ghana,2013,Non-life,insurer,Heritage,gross_premium,GHS,8.1964,4.1368,1.98135,0.014314
+Ghana,2013,Non-life,insurer,NSIA Ghana,gross_premium,GHS,8.1573,4.117,1.98135,0.014245
+Ghana,2013,Non-life,insurer,"SanlamAllianz Insurance (formerly Saham, Sanlam)",gross_premium,GHS,8.1527,4.1147,1.98135,0.014237
+Ghana,2013,Non-life,insurer,Millennium,gross_premium,GHS,7.2596,3.664,1.98135,0.012678
+Ghana,2013,Non-life,insurer,NEM (to 2016),gross_premium,GHS,6.2037,3.131,1.98135,0.010834
+Ghana,2013,Non-life,insurer,Unique,gross_premium,GHS,5.7263,2.8901,1.98135,0.01
+Ghana,2013,Non-life,insurer,Priority,gross_premium,GHS,2.2109,1.1159,1.98135,0.003861
+Ghana,2013,Non-life,insurer,Prime,gross_premium,GHS,1.9799,0.9993,1.98135,0.003457
+Ghana,2013,Non-life,insurer,Imperial General,gross_premium,GHS,0.9668,0.488,1.98135,0.001688
+Ghana,2013,Life,total,Total,gross_premium,GHS,469.2555,236.8362,1.98135,
+Ghana,2013,Life,insurer,SIC Life,gross_premium,GHS,127.2446,64.2212,1.98135,0.271163
+Ghana,2013,Life,insurer,Enterprise Life,gross_premium,GHS,123.8463,62.506,1.98135,0.263921
+Ghana,2013,Life,insurer,Glico Life,gross_premium,GHS,56.0526,28.2901,1.98135,0.11945
+Ghana,2013,Life,insurer,StarLife,gross_premium,GHS,53.4283,26.9656,1.98135,0.113857
+Ghana,2013,Life,insurer,Emple Life (formerly Metropolitan Life),gross_premium,GHS,21.574,10.8885,1.98135,0.045975
+Ghana,2013,Life,insurer,Old Mutual Life Ghana,gross_premium,GHS,15.4583,7.8019,1.98135,0.032942
+Ghana,2013,Life,insurer,Vanguard Life,gross_premium,GHS,12.0734,6.0935,1.98135,0.025729
+Ghana,2013,Life,insurer,miLife (formerly UT Life),gross_premium,GHS,11.4377,5.7727,1.98135,0.024374
+Ghana,2013,Life,insurer,Ghana Life,gross_premium,GHS,10.3337,5.2155,1.98135,0.022021
+Ghana,2013,Life,insurer,Pinnacle Life (formerly Donewell Life),gross_premium,GHS,8.1189,4.0977,1.98135,0.017302
+Ghana,2013,Life,insurer,Phoenix Life,gross_premium,GHS,7.0406,3.5534,1.98135,0.015004
+Ghana,2013,Life,insurer,Quality Life,gross_premium,GHS,7.0219,3.544,1.98135,0.014964
+Ghana,2013,Life,insurer,Prudential Life Ghana,gross_premium,GHS,5.3784,2.7145,1.98135,0.011461
+Ghana,2013,Life,insurer,Ghana Union Assurance Life,gross_premium,GHS,4.7246,2.3845,1.98135,0.010068
+Ghana,2013,Life,insurer,Unique Life,gross_premium,GHS,3.7983,1.917,1.98135,0.008094
+Ghana,2013,Life,insurer,"SanlamAllianz Life (formerly Saham, Sanlam)",gross_premium,GHS,0.9146,0.4616,1.98135,0.001949
+Ghana,2013,Life,insurer,Exceed Life (formerly Capital Express),gross_premium,GHS,0.8093,0.4085,1.98135,0.001725
+Ghana,2014,Non-life,total,Total,gross_premium,GHS,616.7945,212.9392,2.896575,
+Ghana,2014,Non-life,insurer,SIC Insurance,gross_premium,GHS,113.0017,39.0122,2.896575,0.183208
+Ghana,2014,Non-life,insurer,Star Assurance,gross_premium,GHS,71.2288,24.5907,2.896575,0.115482
+Ghana,2014,Non-life,insurer,Enterprise,gross_premium,GHS,70.3986,24.3041,2.896575,0.114136
+Ghana,2014,Non-life,insurer,Hollard,gross_premium,GHS,63.3076,21.856,2.896575,0.10264
+Ghana,2014,Non-life,insurer,Vanguard Assurance,gross_premium,GHS,58.16,20.0789,2.896575,0.094294
+Ghana,2014,Non-life,insurer,Glico General,gross_premium,GHS,46.3972,16.018,2.896575,0.075223
+Ghana,2014,Non-life,insurer,Activa,gross_premium,GHS,26.7137,9.2225,2.896575,0.043311
+Ghana,2014,Non-life,insurer,Phoenix,gross_premium,GHS,25.1784,8.6925,2.896575,0.040821
+Ghana,2014,Non-life,insurer,Allianz Insurance (to 2024),gross_premium,GHS,24.4092,8.4269,2.896575,0.039574
+Ghana,2014,Non-life,insurer,Quality,gross_premium,GHS,19.1377,6.607,2.896575,0.031028
+Ghana,2014,Non-life,insurer,Sunu (formerly Equity Assurance),gross_premium,GHS,15.6964,5.419,2.896575,0.025448
+Ghana,2014,Non-life,insurer,Donewell,gross_premium,GHS,14.6338,5.0521,2.896575,0.023725
+Ghana,2014,Non-life,insurer,Regency (to 2016),gross_premium,GHS,12.4765,4.3073,2.896575,0.020228
+Ghana,2014,Non-life,insurer,Provident,gross_premium,GHS,10.6589,3.6798,2.896575,0.017281
+Ghana,2014,Non-life,insurer,Coronation (formerly Wapic),gross_premium,GHS,8.0138,2.7666,2.896575,0.012993
+Ghana,2014,Non-life,insurer,NEM (to 2016),gross_premium,GHS,6.7826,2.3416,2.896575,0.010997
+Ghana,2014,Non-life,insurer,Millennium,gross_premium,GHS,6.6038,2.2799,2.896575,0.010707
+Ghana,2014,Non-life,insurer,Unique,gross_premium,GHS,5.9832,2.0656,2.896575,0.009701
+Ghana,2014,Non-life,insurer,NSIA Ghana,gross_premium,GHS,5.4286,1.8741,2.896575,0.008801
+Ghana,2014,Non-life,insurer,Prime,gross_premium,GHS,5.3647,1.8521,2.896575,0.008698
+Ghana,2014,Non-life,insurer,Imperial General,gross_premium,GHS,4.621,1.5953,2.896575,0.007492
+Ghana,2014,Non-life,insurer,Priority,gross_premium,GHS,2.5984,0.8971,2.896575,0.004213
+Ghana,2014,Life,total,Total,gross_premium,GHS,571.9082,197.4429,2.896575,
+Ghana,2014,Life,insurer,SIC Life,gross_premium,GHS,158.3237,54.6589,2.896575,0.276834
+Ghana,2014,Life,insurer,Enterprise Life,gross_premium,GHS,156.1232,53.8992,2.896575,0.272987
+Ghana,2014,Life,insurer,StarLife,gross_premium,GHS,68.0761,23.5023,2.896575,0.119033
+Ghana,2014,Life,insurer,Glico Life,gross_premium,GHS,59.0773,20.3956,2.896575,0.103299
+Ghana,2014,Life,insurer,Emple Life (formerly Metropolitan Life),gross_premium,GHS,26.3443,9.095,2.896575,0.046064
+Ghana,2014,Life,insurer,Old Mutual Life Ghana,gross_premium,GHS,16.4182,5.6681,2.896575,0.028708
+Ghana,2014,Life,insurer,Vanguard Life,gross_premium,GHS,16.1959,5.5914,2.896575,0.028319
+Ghana,2014,Life,insurer,miLife (formerly UT Life),gross_premium,GHS,16.1406,5.5723,2.896575,0.028222
+Ghana,2014,Life,insurer,Ghana Life,gross_premium,GHS,12.7203,4.3915,2.896575,0.022242
+Ghana,2014,Life,insurer,Prudential Life Ghana,gross_premium,GHS,11.7225,4.047,2.896575,0.020497
+Ghana,2014,Life,insurer,Quality Life,gross_premium,GHS,8.4642,2.9221,2.896575,0.0148
+Ghana,2014,Life,insurer,Pinnacle Life (formerly Donewell Life),gross_premium,GHS,8.2401,2.8448,2.896575,0.014408
+Ghana,2014,Life,insurer,Ghana Union Assurance Life,gross_premium,GHS,5.0142,1.7311,2.896575,0.008768
+Ghana,2014,Life,insurer,Unique Life,gross_premium,GHS,4.8357,1.6695,2.896575,0.008455
+Ghana,2014,Life,insurer,"SanlamAllianz Life (formerly Saham, Sanlam)",gross_premium,GHS,2.5486,0.8799,2.896575,0.004456
+Ghana,2014,Life,insurer,Esich Life,gross_premium,GHS,1.6633,0.5742,2.896575,0.002908
+Ghana,2015,Non-life,total,Total,gross_premium,GHS,852.7464,229.5635,3.714642,
+Ghana,2015,Non-life,insurer,SIC Insurance,gross_premium,GHS,138.7482,37.3517,3.714642,0.162707
+Ghana,2015,Non-life,insurer,Enterprise,gross_premium,GHS,100.9965,27.1888,3.714642,0.118437
+Ghana,2015,Non-life,insurer,Star Assurance,gross_premium,GHS,91.0703,24.5166,3.714642,0.106797
+Ghana,2015,Non-life,insurer,Hollard,gross_premium,GHS,77.2735,20.8024,3.714642,0.090617
+Ghana,2015,Non-life,insurer,Vanguard Assurance,gross_premium,GHS,72.7597,19.5873,3.714642,0.085324
+Ghana,2015,Non-life,insurer,Glico General,gross_premium,GHS,68.6384,18.4778,3.714642,0.080491
+Ghana,2015,Non-life,insurer,Activa,gross_premium,GHS,38.2682,10.302,3.714642,0.044876
+Ghana,2015,Non-life,insurer,Phoenix,gross_premium,GHS,34.7703,9.3603,3.714642,0.040774
+Ghana,2015,Non-life,insurer,Ghana Union Assurance,gross_premium,GHS,31.5365,8.4898,3.714642,0.036982
+Ghana,2015,Non-life,insurer,Quality,gross_premium,GHS,23.09,6.2159,3.714642,0.027077
+Ghana,2015,Non-life,insurer,Allianz Insurance (to 2024),gross_premium,GHS,21.8585,5.8844,3.714642,0.025633
+Ghana,2015,Non-life,insurer,Sunu (formerly Equity Assurance),gross_premium,GHS,21.2947,5.7326,3.714642,0.024972
+Ghana,2015,Non-life,insurer,Donewell,gross_premium,GHS,20.3571,5.4802,3.714642,0.023872
+Ghana,2015,Non-life,insurer,Regency (to 2016),gross_premium,GHS,17.807,4.7937,3.714642,0.020882
+Ghana,2015,Non-life,insurer,Provident,gross_premium,GHS,14.9524,4.0253,3.714642,0.017534
+Ghana,2015,Non-life,insurer,"SanlamAllianz Insurance (formerly Saham, Sanlam)",gross_premium,GHS,12.9131,3.4763,3.714642,0.015143
+Ghana,2015,Non-life,insurer,Prime,gross_premium,GHS,12.1581,3.273,3.714642,0.014258
+Ghana,2015,Non-life,insurer,Coronation (formerly Wapic),gross_premium,GHS,11.2117,3.0182,3.714642,0.013148
+Ghana,2015,Non-life,insurer,NEM (to 2016),gross_premium,GHS,10.1015,2.7194,3.714642,0.011846
+Ghana,2015,Non-life,insurer,NSIA Ghana,gross_premium,GHS,7.9483,2.1397,3.714642,0.009321
+Ghana,2015,Non-life,insurer,Unique,gross_premium,GHS,7.856,2.1149,3.714642,0.009213
+Ghana,2015,Non-life,insurer,Heritage,gross_premium,GHS,6.756,1.8187,3.714642,0.007923
+Ghana,2015,Non-life,insurer,Imperial General,gross_premium,GHS,6.5082,1.752,3.714642,0.007632
+Ghana,2015,Non-life,insurer,Priority,gross_premium,GHS,3.8722,1.0424,3.714642,0.004541
+Ghana,2015,Life,total,Total,gross_premium,GHS,708.4889,190.7287,3.714642,
+Ghana,2015,Life,insurer,Enterprise Life,gross_premium,GHS,200.6047,54.0038,3.714642,0.283144
+Ghana,2015,Life,insurer,SIC Life,gross_premium,GHS,181.2724,48.7994,3.714642,0.255858
+Ghana,2015,Life,insurer,StarLife,gross_premium,GHS,82.5086,22.2117,3.714642,0.116457
+Ghana,2015,Life,insurer,Glico Life,gross_premium,GHS,67.7019,18.2257,3.714642,0.095558
+Ghana,2015,Life,insurer,Old Mutual Life Ghana,gross_premium,GHS,22.7658,6.1287,3.714642,0.032133
+Ghana,2015,Life,insurer,Prudential Life Ghana,gross_premium,GHS,20.8119,5.6027,3.714642,0.029375
+Ghana,2015,Life,insurer,miLife (formerly UT Life),gross_premium,GHS,18.87,5.0799,3.714642,0.026634
+Ghana,2015,Life,insurer,Vanguard Life,gross_premium,GHS,18.0446,4.8577,3.714642,0.025469
+Ghana,2015,Life,insurer,Ghana Life,gross_premium,GHS,14.7402,3.9681,3.714642,0.020805
+Ghana,2015,Life,insurer,Quality Life,gross_premium,GHS,8.9796,2.4174,3.714642,0.012674
+Ghana,2015,Life,insurer,Phoenix Life,gross_premium,GHS,8.0304,2.1618,3.714642,0.011335
+Ghana,2015,Life,insurer,Esich Life,gross_premium,GHS,8.0175,2.1584,3.714642,0.011316
+Ghana,2015,Life,insurer,Pinnacle Life (formerly Donewell Life),gross_premium,GHS,7.7057,2.0744,3.714642,0.010876
+Ghana,2015,Life,insurer,Ghana Union Assurance Life,gross_premium,GHS,7.3954,1.9909,3.714642,0.010438
+Ghana,2015,Life,insurer,Unique Life,gross_premium,GHS,5.0005,1.3462,3.714642,0.007058
+Ghana,2015,Life,insurer,"SanlamAllianz Life (formerly Saham, Sanlam)",gross_premium,GHS,4.5637,1.2286,3.714642,0.006441
+Ghana,2015,Life,insurer,Aster Life (formerly GN Life),gross_premium,GHS,1.1673,0.3142,3.714642,0.001648
+Ghana,2015,Life,insurer,Exceed Life (formerly Capital Express),gross_premium,GHS,0.4774,0.1285,3.714642,0.000674
+Ghana,2016,Non-life,total,Total,gross_premium,GHS,1071.178,273.9714,3.909817,
+Ghana,2016,Non-life,insurer,SIC Insurance,gross_premium,GHS,160.0619,40.9385,3.909817,0.149426
+Ghana,2016,Non-life,insurer,Enterprise,gross_premium,GHS,135.4465,34.6427,3.909817,0.126446
+Ghana,2016,Non-life,insurer,Star Assurance,gross_premium,GHS,119.7573,30.6299,3.909817,0.1118
+Ghana,2016,Non-life,insurer,Vanguard Assurance,gross_premium,GHS,97.1648,24.8515,3.909817,0.090708
+Ghana,2016,Non-life,insurer,Hollard,gross_premium,GHS,84.0947,21.5086,3.909817,0.078507
+Ghana,2016,Non-life,insurer,Glico General,gross_premium,GHS,69.6609,17.8169,3.909817,0.065032
+Ghana,2016,Non-life,insurer,Phoenix,gross_premium,GHS,46.2786,11.8365,3.909817,0.043203
+Ghana,2016,Non-life,insurer,Activa,gross_premium,GHS,41.0881,10.509,3.909817,0.038358
+Ghana,2016,Non-life,insurer,Ghana Union Assurance,gross_premium,GHS,33.5262,8.5749,3.909817,0.031298
+Ghana,2016,Non-life,insurer,Sunu (formerly Equity Assurance),gross_premium,GHS,31.4682,8.0485,3.909817,0.029377
+Ghana,2016,Non-life,insurer,Quality,gross_premium,GHS,30.8761,7.8971,3.909817,0.028824
+Ghana,2016,Non-life,insurer,Donewell,gross_premium,GHS,30.5304,7.8087,3.909817,0.028502
+Ghana,2016,Non-life,insurer,Prime,gross_premium,GHS,29.3896,7.5169,3.909817,0.027437
+Ghana,2016,Non-life,insurer,RegencyNem,gross_premium,GHS,28.7337,7.3491,3.909817,0.026824
+Ghana,2016,Non-life,insurer,Allianz Insurance (to 2024),gross_premium,GHS,27.1833,6.9526,3.909817,0.025377
+Ghana,2016,Non-life,insurer,Provident,gross_premium,GHS,20.3575,5.2068,3.909817,0.019005
+Ghana,2016,Non-life,insurer,Coronation (formerly Wapic),gross_premium,GHS,15.2897,3.9106,3.909817,0.014274
+Ghana,2016,Non-life,insurer,Millennium,gross_premium,GHS,13.3662,3.4186,3.909817,0.012478
+Ghana,2016,Non-life,insurer,"SanlamAllianz Insurance (formerly Saham, Sanlam)",gross_premium,GHS,11.2076,2.8665,3.909817,0.010463
+Ghana,2016,Non-life,insurer,Unique,gross_premium,GHS,11.168,2.8564,3.909817,0.010426
+Ghana,2016,Non-life,insurer,NSIA Ghana,gross_premium,GHS,10.9982,2.813,3.909817,0.010267
+Ghana,2016,Non-life,insurer,Imperial General,gross_premium,GHS,9.599,2.4551,3.909817,0.008961
+Ghana,2016,Non-life,insurer,Priority,gross_premium,GHS,8.9521,2.2896,3.909817,0.008357
+Ghana,2016,Non-life,insurer,Best Assurance,gross_premium,GHS,4.9795,1.2736,3.909817,0.004649
+Ghana,2016,Life,total,Total,gross_premium,GHS,851.6128,217.814,3.909817,
+Ghana,2016,Life,insurer,Enterprise Life,gross_premium,GHS,235.3119,60.1849,3.909817,0.276313
+Ghana,2016,Life,insurer,SIC Life,gross_premium,GHS,212.9609,54.4683,3.909817,0.250068
+Ghana,2016,Life,insurer,StarLife,gross_premium,GHS,105.6361,27.0182,3.909817,0.124042
+Ghana,2016,Life,insurer,Glico Life,gross_premium,GHS,82.5841,21.1222,3.909817,0.096974
+Ghana,2016,Life,insurer,Prudential Life Ghana,gross_premium,GHS,33.814,8.6485,3.909817,0.039706
+Ghana,2016,Life,insurer,Old Mutual Life Ghana,gross_premium,GHS,33.644,8.605,3.909817,0.039506
+Ghana,2016,Life,insurer,Emple Life (formerly Metropolitan Life),gross_premium,GHS,31.4672,8.0483,3.909817,0.03695
+Ghana,2016,Life,insurer,Vanguard Life,gross_premium,GHS,21.4936,5.4973,3.909817,0.025239
+Ghana,2016,Life,insurer,miLife (formerly UT Life),gross_premium,GHS,19.4638,4.9782,3.909817,0.022855
+Ghana,2016,Life,insurer,Ghana Life,gross_premium,GHS,17.9112,4.5811,3.909817,0.021032
+Ghana,2016,Life,insurer,Esich Life,gross_premium,GHS,12.7946,3.2724,3.909817,0.015024
+Ghana,2016,Life,insurer,Phoenix Life,gross_premium,GHS,10.2716,2.6271,3.909817,0.012061
+Ghana,2016,Life,insurer,Quality Life,gross_premium,GHS,9.4248,2.4105,3.909817,0.011067
+Ghana,2016,Life,insurer,Ghana Union Assurance Life,gross_premium,GHS,7.6365,1.9532,3.909817,0.008967
+Ghana,2016,Life,insurer,Aster Life (formerly GN Life),gross_premium,GHS,7.2324,1.8498,3.909817,0.008493
+Ghana,2016,Life,insurer,"SanlamAllianz Life (formerly Saham, Sanlam)",gross_premium,GHS,5.9996,1.5345,3.909817,0.007045
+Ghana,2016,Life,insurer,Unique Life,gross_premium,GHS,3.6877,0.9432,3.909817,0.00433
+Ghana,2016,Life,insurer,First Insurance,gross_premium,GHS,0.279,0.0714,3.909817,0.000328
+Ghana,2017,Non-life,total,Total,gross_premium,GHS,1190.0863,273.5495,4.350533,
+Ghana,2017,Non-life,insurer,SIC Insurance,gross_premium,GHS,161.9289,37.2205,4.350533,0.136065
+Ghana,2017,Non-life,insurer,Enterprise,gross_premium,GHS,161.4246,37.1046,4.350533,0.135641
+Ghana,2017,Non-life,insurer,Star Assurance,gross_premium,GHS,129.7016,29.8128,4.350533,0.108985
+Ghana,2017,Non-life,insurer,Vanguard Assurance,gross_premium,GHS,99.4451,22.8581,4.350533,0.083561
+Ghana,2017,Non-life,insurer,Hollard,gross_premium,GHS,89.5619,20.5864,4.350533,0.075257
+Ghana,2017,Non-life,insurer,Glico General,gross_premium,GHS,68.8874,15.8342,4.350533,0.057884
+Ghana,2017,Non-life,insurer,Activa,gross_premium,GHS,54.6623,12.5645,4.350533,0.045931
+Ghana,2017,Non-life,insurer,Phoenix,gross_premium,GHS,47.3846,10.8917,4.350533,0.039816
+Ghana,2017,Non-life,insurer,Ghana Union Assurance,gross_premium,GHS,39.2188,9.0147,4.350533,0.032955
+Ghana,2017,Non-life,insurer,Sunu (formerly Equity Assurance),gross_premium,GHS,36.2305,8.3278,4.350533,0.030444
+Ghana,2017,Non-life,insurer,Donewell,gross_premium,GHS,35.6711,8.1992,4.350533,0.029974
+Ghana,2017,Non-life,insurer,Quality,gross_premium,GHS,34.7402,7.9853,4.350533,0.029191
+Ghana,2017,Non-life,insurer,Prime,gross_premium,GHS,29.5429,6.7906,4.350533,0.024824
+Ghana,2017,Non-life,insurer,Allianz Insurance (to 2024),gross_premium,GHS,28.5274,6.5572,4.350533,0.023971
+Ghana,2017,Non-life,insurer,RegencyNem,gross_premium,GHS,25.9703,5.9695,4.350533,0.021822
+Ghana,2017,Non-life,insurer,"SanlamAllianz Insurance (formerly Saham, Sanlam)",gross_premium,GHS,23.5507,5.4133,4.350533,0.019789
+Ghana,2017,Non-life,insurer,Provident,gross_premium,GHS,21.4199,4.9235,4.350533,0.017999
+Ghana,2017,Non-life,insurer,Coronation (formerly Wapic),gross_premium,GHS,16.7864,3.8585,4.350533,0.014105
+Ghana,2017,Non-life,insurer,Millennium,gross_premium,GHS,15.3216,3.5218,4.350533,0.012874
+Ghana,2017,Non-life,insurer,NSIA Ghana,gross_premium,GHS,13.3248,3.0628,4.350533,0.011196
+Ghana,2017,Non-life,insurer,Priority,gross_premium,GHS,12.4774,2.868,4.350533,0.010484
+Ghana,2017,Non-life,insurer,Imperial General,gross_premium,GHS,11.9669,2.7507,4.350533,0.010056
+Ghana,2017,Non-life,insurer,Unique,gross_premium,GHS,11.0655,2.5435,4.350533,0.009298
+Ghana,2017,Non-life,insurer,Heritage,gross_premium,GHS,9.6945,2.2283,4.350533,0.008146
+Ghana,2017,Non-life,insurer,Best Assurance,gross_premium,GHS,9.4596,2.1744,4.350533,0.007949
+Ghana,2017,Non-life,insurer,Loyalty,gross_premium,GHS,1.5291,0.3515,4.350533,0.001285
+Ghana,2017,Non-life,insurer,Multi,gross_premium,GHS,0.5927,0.1362,4.350533,0.000498
+Ghana,2017,Life,total,Total,gross_premium,GHS,1061.8918,244.0832,4.350533,
+Ghana,2017,Life,insurer,Enterprise Life,gross_premium,GHS,297.5987,68.4051,4.350533,0.280253
+Ghana,2017,Life,insurer,SIC Life,gross_premium,GHS,258.291,59.37,4.350533,0.243237
+Ghana,2017,Life,insurer,StarLife,gross_premium,GHS,151.2036,34.7552,4.350533,0.142391
+Ghana,2017,Life,insurer,Glico Life,gross_premium,GHS,95.8911,22.0412,4.350533,0.090302
+Ghana,2017,Life,insurer,Old Mutual Life Ghana,gross_premium,GHS,55.6287,12.7866,4.350533,0.052386
+Ghana,2017,Life,insurer,Prudential Life Ghana,gross_premium,GHS,52.5998,12.0904,4.350533,0.049534
+Ghana,2017,Life,insurer,Emple Life (formerly Metropolitan Life),gross_premium,GHS,39.7051,9.1265,4.350533,0.037391
+Ghana,2017,Life,insurer,miLife (formerly UT Life),gross_premium,GHS,24.1784,5.5576,4.350533,0.022769
+Ghana,2017,Life,insurer,Vanguard Life,gross_premium,GHS,15.5296,3.5696,4.350533,0.014624
+Ghana,2017,Life,insurer,Aster Life (formerly GN Life),gross_premium,GHS,15.4057,3.5411,4.350533,0.014508
+Ghana,2017,Life,insurer,Phoenix Life,gross_premium,GHS,13.0355,2.9963,4.350533,0.012276
+Ghana,2017,Life,insurer,Quality Life,gross_premium,GHS,10.945,2.5158,4.350533,0.010307
+Ghana,2017,Life,insurer,Ghana Union Assurance Life,gross_premium,GHS,9.4856,2.1803,4.350533,0.008933
+Ghana,2017,Life,insurer,Pinnacle Life (formerly Donewell Life),gross_premium,GHS,8.2342,1.8927,4.350533,0.007754
+Ghana,2017,Life,insurer,"SanlamAllianz Life (formerly Saham, Sanlam)",gross_premium,GHS,7.9353,1.824,4.350533,0.007473
+Ghana,2017,Life,insurer,Unique Life,gross_premium,GHS,2.9931,0.688,4.350533,0.002819
+Ghana,2017,Life,insurer,Africa Life,gross_premium,GHS,1.6555,0.3805,4.350533,0.001559
+Ghana,2017,Life,insurer,First Insurance,gross_premium,GHS,1.2646,0.2907,4.350533,0.001191
+Ghana,2017,Life,insurer,A-Plus Life,gross_premium,GHS,0.2274,0.0523,4.350533,0.000214
+Ghana,2017,Life,insurer,Avance Life,gross_premium,GHS,0.0838,0.0193,4.350533,7.9e-05
+Ghana,2018,Non-life,total,Total,gross_premium,GHS,1299.2884,283.358,4.585325,
+Ghana,2018,Non-life,insurer,Enterprise,gross_premium,GHS,184.2814,40.1894,4.585325,0.141833
+Ghana,2018,Non-life,insurer,SIC Insurance,gross_premium,GHS,177.9953,38.8185,4.585325,0.136994
+Ghana,2018,Non-life,insurer,Star Assurance,gross_premium,GHS,122.8114,26.7836,4.585325,0.094522
+Ghana,2018,Non-life,insurer,Vanguard Assurance,gross_premium,GHS,104.3031,22.7472,4.585325,0.080277
+Ghana,2018,Non-life,insurer,Hollard,gross_premium,GHS,96.8197,21.1151,4.585325,0.074517
+Ghana,2018,Non-life,insurer,Glico General,gross_premium,GHS,74.9134,16.3376,4.585325,0.057657
+Ghana,2018,Non-life,insurer,Activa,gross_premium,GHS,66.2412,14.4463,4.585325,0.050983
+Ghana,2018,Non-life,insurer,Phoenix,gross_premium,GHS,49.108,10.7098,4.585325,0.037796
+Ghana,2018,Non-life,insurer,Ghana Union Assurance,gross_premium,GHS,43.165,9.4137,4.585325,0.033222
+Ghana,2018,Non-life,insurer,Sunu (formerly Equity Assurance),gross_premium,GHS,40.4909,8.8305,4.585325,0.031164
+Ghana,2018,Non-life,insurer,Donewell,gross_premium,GHS,38.7879,8.4591,4.585325,0.029853
+Ghana,2018,Non-life,insurer,Allianz Insurance (to 2024),gross_premium,GHS,37.9258,8.2711,4.585325,0.02919
+Ghana,2018,Non-life,insurer,Quality,gross_premium,GHS,37.0915,8.0892,4.585325,0.028548
+Ghana,2018,Non-life,insurer,RegencyNem,gross_premium,GHS,26.5662,5.7937,4.585325,0.020447
+Ghana,2018,Non-life,insurer,Prime,gross_premium,GHS,25.8066,5.6281,4.585325,0.019862
+Ghana,2018,Non-life,insurer,"SanlamAllianz Insurance (formerly Saham, Sanlam)",gross_premium,GHS,25.6543,5.5949,4.585325,0.019745
+Ghana,2018,Non-life,insurer,Provident,gross_premium,GHS,22.1864,4.8386,4.585325,0.017076
+Ghana,2018,Non-life,insurer,Coronation (formerly Wapic),gross_premium,GHS,22.0511,4.8091,4.585325,0.016972
+Ghana,2018,Non-life,insurer,Millennium,gross_premium,GHS,15.7154,3.4273,4.585325,0.012095
+Ghana,2018,Non-life,insurer,Heritage,gross_premium,GHS,14.5083,3.1641,4.585325,0.011166
+Ghana,2018,Non-life,insurer,Priority,gross_premium,GHS,14.4042,3.1414,4.585325,0.011086
+Ghana,2018,Non-life,insurer,Best Assurance,gross_premium,GHS,12.9572,2.8258,4.585325,0.009973
+Ghana,2018,Non-life,insurer,NSIA Ghana,gross_premium,GHS,11.7795,2.569,4.585325,0.009066
+Ghana,2018,Non-life,insurer,Unique,gross_premium,GHS,11.6792,2.5471,4.585325,0.008989
+Ghana,2018,Non-life,insurer,Imperial General,gross_premium,GHS,11.3951,2.4851,4.585325,0.00877
+Ghana,2018,Non-life,insurer,Loyalty,gross_premium,GHS,4.6925,1.0234,4.585325,0.003612
+Ghana,2018,Non-life,insurer,GN Insurance,gross_premium,GHS,2.9249,0.6379,4.585325,0.002251
+Ghana,2018,Non-life,insurer,Multi,gross_premium,GHS,2.1097,0.4601,4.585325,0.001624
+Ghana,2018,Non-life,insurer,Serene,gross_premium,GHS,0.9232,0.2013,4.585325,0.000711
+Ghana,2018,Life,total,Total,gross_premium,GHS,1335.6674,291.2918,4.585325,
+Ghana,2018,Life,insurer,Enterprise Life,gross_premium,GHS,355.474,77.5243,4.585325,0.26614
+Ghana,2018,Life,insurer,SIC Life,gross_premium,GHS,304.5221,66.4123,4.585325,0.227992
+Ghana,2018,Life,insurer,StarLife,gross_premium,GHS,209.2971,45.645,4.585325,0.156699
+Ghana,2018,Life,insurer,Glico Life,gross_premium,GHS,109.0175,23.7753,4.585325,0.08162
+Ghana,2018,Life,insurer,Prudential Life Ghana,gross_premium,GHS,81.5896,17.7936,4.585325,0.061085
+Ghana,2018,Life,insurer,Old Mutual Life Ghana,gross_premium,GHS,68.0554,14.842,4.585325,0.050952
+Ghana,2018,Life,insurer,Emple Life (formerly Metropolitan Life),gross_premium,GHS,43.8371,9.5603,4.585325,0.03282
+Ghana,2018,Life,insurer,miLife (formerly UT Life),gross_premium,GHS,32.1947,7.0212,4.585325,0.024104
+Ghana,2018,Life,insurer,Aster Life (formerly GN Life),gross_premium,GHS,22.0987,4.8194,4.585325,0.016545
+Ghana,2018,Life,insurer,Ghana Life,gross_premium,GHS,21.3192,4.6494,4.585325,0.015961
+Ghana,2018,Life,insurer,Vanguard Life,gross_premium,GHS,17.8151,3.8852,4.585325,0.013338
+Ghana,2018,Life,insurer,Phoenix Life,gross_premium,GHS,15.0727,3.2872,4.585325,0.011285
+Ghana,2018,Life,insurer,Quality Life,gross_premium,GHS,13.8078,3.0113,4.585325,0.010338
+Ghana,2018,Life,insurer,Pinnacle Life (formerly Donewell Life),gross_premium,GHS,12.3166,2.6861,4.585325,0.009221
+Ghana,2018,Life,insurer,"SanlamAllianz Life (formerly Saham, Sanlam)",gross_premium,GHS,12.2477,2.6711,4.585325,0.00917
+Ghana,2018,Life,insurer,Ghana Union Assurance Life,gross_premium,GHS,9.1917,2.0046,4.585325,0.006882
+Ghana,2018,Life,insurer,Beige Assure,gross_premium,GHS,3.1211,0.6807,4.585325,0.002337
+Ghana,2018,Life,insurer,First Insurance,gross_premium,GHS,2.2455,0.4897,4.585325,0.001681
+Ghana,2018,Life,insurer,Allianz Life (to 2024),gross_premium,GHS,1.2911,0.2816,4.585325,0.000967
+Ghana,2018,Life,insurer,Exceed Life (formerly Capital Express),gross_premium,GHS,0.7585,0.1654,4.585325,0.000568
+Ghana,2018,Life,insurer,Hollard Life,gross_premium,GHS,0.3943,0.086,4.585325,0.000295
+Ghana,2019,Non-life,total,Total,gross_premium,GHS,1558.8919,298.789,5.217367,
+Ghana,2019,Non-life,insurer,SIC Insurance,gross_premium,GHS,211.5141,40.5404,5.217367,0.135682
+Ghana,2019,Non-life,insurer,Enterprise,gross_premium,GHS,207.0588,39.6865,5.217367,0.132824
+Ghana,2019,Non-life,insurer,Hollard,gross_premium,GHS,123.5598,23.6824,5.217367,0.079261
+Ghana,2019,Non-life,insurer,Star Assurance,gross_premium,GHS,121.6529,23.3169,5.217367,0.078038
+Ghana,2019,Non-life,insurer,Glico General,gross_premium,GHS,113.8053,21.8128,5.217367,0.073004
+Ghana,2019,Non-life,insurer,Vanguard Assurance,gross_premium,GHS,104.7303,20.0734,5.217367,0.067183
+Ghana,2019,Non-life,insurer,Ghana Union Assurance,gross_premium,GHS,92.4175,17.7134,5.217367,0.059284
+Ghana,2019,Non-life,insurer,Activa,gross_premium,GHS,73.7336,14.1323,5.217367,0.047299
+Ghana,2019,Non-life,insurer,Donewell,gross_premium,GHS,58.4388,11.2008,5.217367,0.037487
+Ghana,2019,Non-life,insurer,Phoenix,gross_premium,GHS,52.6942,10.0998,5.217367,0.033802
+Ghana,2019,Non-life,insurer,Sunu (formerly Equity Assurance),gross_premium,GHS,47.5278,9.1095,5.217367,0.030488
+Ghana,2019,Non-life,insurer,Quality,gross_premium,GHS,44.63,8.5541,5.217367,0.028629
+Ghana,2019,Non-life,insurer,Prime,gross_premium,GHS,34.1126,6.5383,5.217367,0.021883
+Ghana,2019,Non-life,insurer,"SanlamAllianz Insurance (formerly Saham, Sanlam)",gross_premium,GHS,34.0923,6.5344,5.217367,0.02187
+Ghana,2019,Non-life,insurer,RegencyNem,gross_premium,GHS,30.1612,5.7809,5.217367,0.019348
+Ghana,2019,Non-life,insurer,Allianz Insurance (to 2024),gross_premium,GHS,28.7746,5.5152,5.217367,0.018458
+Ghana,2019,Non-life,insurer,Provident,gross_premium,GHS,27.612,5.2923,5.217367,0.017713
+Ghana,2019,Non-life,insurer,Heritage,gross_premium,GHS,24.1397,4.6268,5.217367,0.015485
+Ghana,2019,Non-life,insurer,Coronation (formerly Wapic),gross_premium,GHS,23.2899,4.4639,5.217367,0.01494
+Ghana,2019,Non-life,insurer,Millennium,gross_premium,GHS,17.6771,3.3881,5.217367,0.01134
+Ghana,2019,Non-life,insurer,Priority,gross_premium,GHS,17.3916,3.3334,5.217367,0.011156
+Ghana,2019,Non-life,insurer,NSIA Ghana,gross_premium,GHS,13.816,2.6481,5.217367,0.008863
+Ghana,2019,Non-life,insurer,Unique,gross_premium,GHS,13.5553,2.5981,5.217367,0.008696
+Ghana,2019,Non-life,insurer,Best Assurance,gross_premium,GHS,13.1533,2.5211,5.217367,0.008438
+Ghana,2019,Non-life,insurer,Imperial General,gross_premium,GHS,10.6858,2.0481,5.217367,0.006855
+Ghana,2019,Non-life,insurer,Loyalty,gross_premium,GHS,8.2343,1.5782,5.217367,0.005282
+Ghana,2019,Non-life,insurer,Serene,gross_premium,GHS,6.0466,1.1589,5.217367,0.003879
+Ghana,2019,Non-life,insurer,Bedrock,gross_premium,GHS,2.3133,0.4434,5.217367,0.001484
+Ghana,2019,Non-life,insurer,Multi,gross_premium,GHS,2.0732,0.3974,5.217367,0.00133
+Ghana,2019,Life,total,Total,gross_premium,GHS,1648.8409,316.0293,5.217367,
+Ghana,2019,Life,insurer,Enterprise Life,gross_premium,GHS,436.674,83.6962,5.217367,0.264837
+Ghana,2019,Life,insurer,SIC Life,gross_premium,GHS,354.5828,67.962,5.217367,0.21505
+Ghana,2019,Life,insurer,StarLife,gross_premium,GHS,260.8119,49.9892,5.217367,0.158179
+Ghana,2019,Life,insurer,Glico Life,gross_premium,GHS,120.9823,23.1884,5.217367,0.073374
+Ghana,2019,Life,insurer,Prudential Life Ghana,gross_premium,GHS,115.3957,22.1176,5.217367,0.069986
+Ghana,2019,Life,insurer,Old Mutual Life Ghana,gross_premium,GHS,81.0227,15.5294,5.217367,0.049139
+Ghana,2019,Life,insurer,Emple Life (formerly Metropolitan Life),gross_premium,GHS,68.7566,13.1784,5.217367,0.0417
+Ghana,2019,Life,insurer,miLife (formerly UT Life),gross_premium,GHS,48.5041,9.2967,5.217367,0.029417
+Ghana,2019,Life,insurer,Ghana Life,gross_premium,GHS,21.5976,4.1396,5.217367,0.013099
+Ghana,2019,Life,insurer,"SanlamAllianz Life (formerly Saham, Sanlam)",gross_premium,GHS,19.8496,3.8045,5.217367,0.012038
+Ghana,2019,Life,insurer,Phoenix Life,gross_premium,GHS,19.5997,3.7566,5.217367,0.011887
+Ghana,2019,Life,insurer,Allianz Life (to 2024),gross_premium,GHS,18.5574,3.5569,5.217367,0.011255
+Ghana,2019,Life,insurer,Quality Life,gross_premium,GHS,17.9363,3.4378,5.217367,0.010878
+Ghana,2019,Life,insurer,Vanguard Life,gross_premium,GHS,17.4586,3.3462,5.217367,0.010588
+Ghana,2019,Life,insurer,Pinnacle Life (formerly Donewell Life),gross_premium,GHS,16.1553,3.0964,5.217367,0.009798
+Ghana,2019,Life,insurer,Ghana Union Assurance Life,gross_premium,GHS,10.6079,2.0332,5.217367,0.006434
+Ghana,2019,Life,insurer,Aster Life (formerly GN Life),gross_premium,GHS,9.7156,1.8622,5.217367,0.005892
+Ghana,2019,Life,insurer,Hollard Life,gross_premium,GHS,6.8507,1.3131,5.217367,0.004155
+Ghana,2019,Life,insurer,First Insurance,gross_premium,GHS,3.1188,0.5978,5.217367,0.001892
+Ghana,2019,Life,insurer,Exceed Life (formerly Capital Express),gross_premium,GHS,0.6635,0.1272,5.217367,0.000402
+Ghana,2020,Non-life,total,Total,gross_premium,GHS,1934.7384,345.754,5.595708,
+Ghana,2020,Non-life,insurer,Enterprise,gross_premium,GHS,259.6864,46.4081,5.595708,0.134223
+Ghana,2020,Non-life,insurer,SIC Insurance,gross_premium,GHS,242.6888,43.3705,5.595708,0.125438
+Ghana,2020,Non-life,insurer,Hollard,gross_premium,GHS,172.2616,30.7846,5.595708,0.089036
+Ghana,2020,Non-life,insurer,Glico General,gross_premium,GHS,147.9578,26.4413,5.595708,0.076474
+Ghana,2020,Non-life,insurer,Star Assurance,gross_premium,GHS,146.9802,26.2666,5.595708,0.075969
+Ghana,2020,Non-life,insurer,Vanguard Assurance,gross_premium,GHS,138.801,24.8049,5.595708,0.071741
+Ghana,2020,Non-life,insurer,Ghana Union Assurance,gross_premium,GHS,113.8132,20.3394,5.595708,0.058826
+Ghana,2020,Non-life,insurer,Activa,gross_premium,GHS,80.1426,14.3222,5.595708,0.041423
+Ghana,2020,Non-life,insurer,Phoenix,gross_premium,GHS,68.9015,12.3133,5.595708,0.035613
+Ghana,2020,Non-life,insurer,Sunu (formerly Equity Assurance),gross_premium,GHS,59.2916,10.5959,5.595708,0.030646
+Ghana,2020,Non-life,insurer,Allianz Insurance (to 2024),gross_premium,GHS,55.875,9.9853,5.595708,0.02888
+Ghana,2020,Non-life,insurer,Prime,gross_premium,GHS,51.4171,9.1887,5.595708,0.026576
+Ghana,2020,Non-life,insurer,Donewell,gross_premium,GHS,47.5842,8.5037,5.595708,0.024595
+Ghana,2020,Non-life,insurer,Quality,gross_premium,GHS,46.1422,8.246,5.595708,0.023849
+Ghana,2020,Non-life,insurer,Provident,gross_premium,GHS,40.6487,7.2643,5.595708,0.02101
+Ghana,2020,Non-life,insurer,RegencyNem,gross_premium,GHS,40.0417,7.1558,5.595708,0.020696
+Ghana,2020,Non-life,insurer,"SanlamAllianz Insurance (formerly Saham, Sanlam)",gross_premium,GHS,37.8207,6.7589,5.595708,0.019548
+Ghana,2020,Non-life,insurer,Priority,gross_premium,GHS,27.9662,4.9978,5.595708,0.014455
+Ghana,2020,Non-life,insurer,Millennium,gross_premium,GHS,26.8602,4.8001,5.595708,0.013883
+Ghana,2020,Non-life,insurer,Best Assurance,gross_premium,GHS,22.3213,3.989,5.595708,0.011537
+Ghana,2020,Non-life,insurer,Serene,gross_premium,GHS,21.2204,3.7923,5.595708,0.010968
+Ghana,2020,Non-life,insurer,Coronation (formerly Wapic),gross_premium,GHS,20.2626,3.6211,5.595708,0.010473
+Ghana,2020,Non-life,insurer,Unique,gross_premium,GHS,17.7799,3.1774,5.595708,0.00919
+Ghana,2020,Non-life,insurer,NSIA Ghana,gross_premium,GHS,17.7242,3.1675,5.595708,0.009161
+Ghana,2020,Non-life,insurer,Imperial General,gross_premium,GHS,16.0052,2.8603,5.595708,0.008273
+Ghana,2020,Non-life,insurer,Loyalty,gross_premium,GHS,10.7921,1.9286,5.595708,0.005578
+Ghana,2020,Non-life,insurer,Bedrock,gross_premium,GHS,3.7521,0.6705,5.595708,0.001939
+Ghana,2020,Life,total,Total,gross_premium,GHS,1998.7909,357.2007,5.595708,
+Ghana,2020,Life,insurer,Enterprise Life,gross_premium,GHS,521.2699,93.1553,5.595708,0.260793
+Ghana,2020,Life,insurer,SIC Life,gross_premium,GHS,401.6455,71.7774,5.595708,0.200944
+Ghana,2020,Life,insurer,StarLife,gross_premium,GHS,321.5014,57.455,5.595708,0.160848
+Ghana,2020,Life,insurer,Prudential Life Ghana,gross_premium,GHS,157.7429,28.19,5.595708,0.078919
+Ghana,2020,Life,insurer,Glico Life,gross_premium,GHS,148.9336,26.6157,5.595708,0.074512
+Ghana,2020,Life,insurer,Emple Life (formerly Metropolitan Life),gross_premium,GHS,99.3303,17.7512,5.595708,0.049695
+Ghana,2020,Life,insurer,Old Mutual Life Ghana,gross_premium,GHS,83.1842,14.8657,5.595708,0.041617
+Ghana,2020,Life,insurer,miLife (formerly UT Life),gross_premium,GHS,80.7032,14.4223,5.595708,0.040376
+Ghana,2020,Life,insurer,Allianz Life (to 2024),gross_premium,GHS,31.662,5.6583,5.595708,0.015841
+Ghana,2020,Life,insurer,Phoenix Life,gross_premium,GHS,30.1848,5.3943,5.595708,0.015102
+Ghana,2020,Life,insurer,"SanlamAllianz Life (formerly Saham, Sanlam)",gross_premium,GHS,24.3338,4.3487,5.595708,0.012174
+Ghana,2020,Life,insurer,Quality Life,gross_premium,GHS,24.2165,4.3277,5.595708,0.012116
+Ghana,2020,Life,insurer,Pinnacle Life (formerly Donewell Life),gross_premium,GHS,19.7785,3.5346,5.595708,0.009895
+Ghana,2020,Life,insurer,Vanguard Life,gross_premium,GHS,16.8614,3.0133,5.595708,0.008436
+Ghana,2020,Life,insurer,Hollard Life,gross_premium,GHS,14.3268,2.5603,5.595708,0.007168
+Ghana,2020,Life,insurer,Ghana Union Assurance Life,gross_premium,GHS,11.7623,2.102,5.595708,0.005885
+Ghana,2020,Life,insurer,First Insurance,gross_premium,GHS,5.0682,0.9057,5.595708,0.002536
+Ghana,2020,Life,insurer,Exceed Life (formerly Capital Express),gross_premium,GHS,3.2992,0.5896,5.595708,0.001651
+Ghana,2020,Life,insurer,Aster Life (formerly GN Life),gross_premium,GHS,2.9865,0.5337,5.595708,0.001494
+Ghana,2021,Non-life,class,Motor,gross_premium,GHS,1165.232,200.7048,5.8057,
+Ghana,2021,Non-life,class,Fire and property,gross_premium,GHS,601.7175,103.6425,5.8057,
+Ghana,2021,Non-life,class,Engineering,gross_premium,GHS,165.8502,28.5668,5.8057,
+Ghana,2021,Non-life,class,Bonds and financial guarantees,gross_premium,GHS,149.9435,25.8269,5.8057,
+Ghana,2021,Non-life,class,"Liability, indemnity and workers' compensation",gross_premium,GHS,96.8944,16.6895,5.8057,
+Ghana,2021,Non-life,class,Marine and aviation,gross_premium,GHS,91.0856,15.689,5.8057,
+Ghana,2021,Non-life,class,"Accident, travel, health and medical",gross_premium,GHS,76.5896,13.1921,5.8057,
+Ghana,2021,Non-life,class,Other and microinsurance,gross_premium,GHS,14.4629,2.4912,5.8057,
+Ghana,2021,Non-life,total,Total,gross_premium,GHS,2361.7757,406.8029,5.8057,
+Ghana,2021,Non-life,insurer,Enterprise,gross_premium,GHS,335.1703,57.7312,5.8057,0.141915
+Ghana,2021,Non-life,insurer,SIC Insurance,gross_premium,GHS,276.2237,47.578,5.8057,0.116956
+Ghana,2021,Non-life,insurer,Hollard,gross_premium,GHS,212.4917,36.6005,5.8057,0.089971
+Ghana,2021,Non-life,insurer,Star Assurance,gross_premium,GHS,192.3716,33.135,5.8057,0.081452
+Ghana,2021,Non-life,insurer,Glico General,gross_premium,GHS,172.9109,29.783,5.8057,0.073212
+Ghana,2021,Non-life,insurer,Vanguard Assurance,gross_premium,GHS,162.6096,28.0086,5.8057,0.068851
+Ghana,2021,Non-life,insurer,Ghana Union Assurance,gross_premium,GHS,140.9096,24.2709,5.8057,0.059663
+Ghana,2021,Non-life,insurer,Activa,gross_premium,GHS,116.0647,19.9915,5.8057,0.049143
+Ghana,2021,Non-life,insurer,Phoenix,gross_premium,GHS,86.4976,14.8987,5.8057,0.036624
+Ghana,2021,Non-life,insurer,Sunu (formerly Equity Assurance),gross_premium,GHS,66.6201,11.4749,5.8057,0.028208
+Ghana,2021,Non-life,insurer,Prime,gross_premium,GHS,65.023,11.1999,5.8057,0.027531
+Ghana,2021,Non-life,insurer,Quality,gross_premium,GHS,63.2592,10.8961,5.8057,0.026785
+Ghana,2021,Non-life,insurer,Provident,gross_premium,GHS,53.1101,9.1479,5.8057,0.022487
+Ghana,2021,Non-life,insurer,Donewell,gross_premium,GHS,52.9089,9.1133,5.8057,0.022402
+Ghana,2021,Non-life,insurer,"SanlamAllianz Insurance (formerly Saham, Sanlam)",gross_premium,GHS,49.1841,8.4717,5.8057,0.020825
+Ghana,2021,Non-life,insurer,Allianz Insurance (to 2024),gross_premium,GHS,47.9645,8.2616,5.8057,0.020309
+Ghana,2021,Non-life,insurer,Serene,gross_premium,GHS,43.3644,7.4693,5.8057,0.018361
+Ghana,2021,Non-life,insurer,Millennium,gross_premium,GHS,41.7792,7.1962,5.8057,0.01769
+Ghana,2021,Non-life,insurer,Priority,gross_premium,GHS,40.9064,7.0459,5.8057,0.01732
+Ghana,2021,Non-life,insurer,Imperial General,gross_premium,GHS,25.0793,4.3198,5.8057,0.010619
+Ghana,2021,Non-life,insurer,Coronation (formerly Wapic),gross_premium,GHS,24.5968,4.2367,5.8057,0.010415
+Ghana,2021,Non-life,insurer,Unique,gross_premium,GHS,24.1484,4.1594,5.8057,0.010225
+Ghana,2021,Non-life,insurer,NSIA Ghana,gross_premium,GHS,23.3331,4.019,5.8057,0.009879
+Ghana,2021,Non-life,insurer,Best Assurance,gross_premium,GHS,20.853,3.5918,5.8057,0.008829
+Ghana,2021,Non-life,insurer,Loyalty,gross_premium,GHS,20.4565,3.5235,5.8057,0.008662
+Ghana,2021,Non-life,insurer,Bedrock,gross_premium,GHS,3.9388,0.6784,5.8057,0.001668
+Ghana,2021,Life,class,Individual life,gross_premium,GHS,2113.5269,364.0434,5.8057,
+Ghana,2021,Life,class,Group life,gross_premium,GHS,173.9671,29.9649,5.8057,
+Ghana,2021,Life,class,Other approved products and microinsurance,gross_premium,GHS,136.6601,23.539,5.8057,
+Ghana,2021,Life,class,Credit life,gross_premium,GHS,88.6589,15.271,5.8057,
+Ghana,2021,Life,class,Annuities,gross_premium,GHS,0.597,0.1028,5.8057,
+Ghana,2021,Life,total,Total,gross_premium,GHS,2513.3482,432.9105,5.8057,
+Ghana,2021,Life,insurer,Enterprise Life,gross_premium,GHS,608.8001,104.8625,5.8057,0.242227
+Ghana,2021,Life,insurer,SIC Life,gross_premium,GHS,476.0333,81.9941,5.8057,0.189402
+Ghana,2021,Life,insurer,StarLife,gross_premium,GHS,411.7982,70.93,5.8057,0.163844
+Ghana,2021,Life,insurer,Prudential Life Ghana,gross_premium,GHS,223.408,38.4808,5.8057,0.088889
+Ghana,2021,Life,insurer,Glico Life,gross_premium,GHS,179.5099,30.9196,5.8057,0.071423
+Ghana,2021,Life,insurer,miLife (formerly UT Life),gross_premium,GHS,134.3016,23.1327,5.8057,0.053435
+Ghana,2021,Life,insurer,Emple Life (formerly Metropolitan Life),gross_premium,GHS,117.1405,20.1768,5.8057,0.046607
+Ghana,2021,Life,insurer,Old Mutual Life Ghana,gross_premium,GHS,103.7686,17.8736,5.8057,0.041287
+Ghana,2021,Life,insurer,Allianz Life (to 2024),gross_premium,GHS,49.6869,8.5583,5.8057,0.019769
+Ghana,2021,Life,insurer,Phoenix Life,gross_premium,GHS,41.1741,7.092,5.8057,0.016382
+Ghana,2021,Life,insurer,"SanlamAllianz Life (formerly Saham, Sanlam)",gross_premium,GHS,33.463,5.7638,5.8057,0.013314
+Ghana,2021,Life,insurer,Quality Life,gross_premium,GHS,27.0677,4.6623,5.8057,0.01077
+Ghana,2021,Life,insurer,Pinnacle Life (formerly Donewell Life),gross_premium,GHS,24.0366,4.1402,5.8057,0.009564
+Ghana,2021,Life,insurer,Hollard Life,gross_premium,GHS,20.8753,3.5957,5.8057,0.008306
+Ghana,2021,Life,insurer,Vanguard Life,gross_premium,GHS,17.2106,2.9644,5.8057,0.006848
+Ghana,2021,Life,insurer,Ghana Life,gross_premium,GHS,16.7609,2.887,5.8057,0.006669
+Ghana,2021,Life,insurer,Ghana Union Assurance Life,gross_premium,GHS,14.0035,2.412,5.8057,0.005572
+Ghana,2021,Life,insurer,Exceed Life (formerly Capital Express),gross_premium,GHS,6.0357,1.0396,5.8057,0.002401
+Ghana,2021,Life,insurer,First Insurance,gross_premium,GHS,5.9499,1.0248,5.8057,0.002367
+Ghana,2021,Life,insurer,Aster Life (formerly GN Life),gross_premium,GHS,2.3238,0.4003,5.8057,0.000925
+Ghana,2022,Non-life,class,Motor,gross_premium,GHS,1416.0819,171.1815,8.2724,
+Ghana,2022,Non-life,class,Fire and property,gross_premium,GHS,846.5101,102.3294,8.2724,
+Ghana,2022,Non-life,class,"Liability, indemnity and workers' compensation",gross_premium,GHS,217.4575,26.2871,8.2724,
+Ghana,2022,Non-life,class,Engineering,gross_premium,GHS,194.916,23.5622,8.2724,
+Ghana,2022,Non-life,class,Marine and aviation,gross_premium,GHS,147.0149,17.7717,8.2724,
+Ghana,2022,Non-life,class,Bonds and financial guarantees,gross_premium,GHS,136.9618,16.5565,8.2724,
+Ghana,2022,Non-life,class,"Accident, travel, health and medical",gross_premium,GHS,109.5158,13.2387,8.2724,
+Ghana,2022,Non-life,class,Other and microinsurance,gross_premium,GHS,23.6327,2.8568,8.2724,
+Ghana,2022,Non-life,total,Total,gross_premium,GHS,3092.0908,373.784,8.2724,
+Ghana,2022,Non-life,insurer,Enterprise,gross_premium,GHS,432.3825,52.2681,8.2724,0.139835
+Ghana,2022,Non-life,insurer,SIC Insurance,gross_premium,GHS,370.5235,44.7903,8.2724,0.119829
+Ghana,2022,Non-life,insurer,Hollard,gross_premium,GHS,272.5373,32.9454,8.2724,0.08814
+Ghana,2022,Non-life,insurer,Glico General,gross_premium,GHS,252.1445,30.4802,8.2724,0.081545
+Ghana,2022,Non-life,insurer,Star Assurance,gross_premium,GHS,231.2319,27.9522,8.2724,0.074782
+Ghana,2022,Non-life,insurer,Vanguard Assurance,gross_premium,GHS,213.351,25.7907,8.2724,0.068999
+Ghana,2022,Non-life,insurer,Ghana Union Assurance,gross_premium,GHS,192.4298,23.2617,8.2724,0.062233
+Ghana,2022,Non-life,insurer,Activa,gross_premium,GHS,164.5754,19.8945,8.2724,0.053225
+Ghana,2022,Non-life,insurer,Phoenix,gross_premium,GHS,99.0298,11.9711,8.2724,0.032027
+Ghana,2022,Non-life,insurer,"SanlamAllianz Insurance (formerly Saham, Sanlam)",gross_premium,GHS,87.5918,10.5884,8.2724,0.028328
+Ghana,2022,Non-life,insurer,Prime,gross_premium,GHS,86.6843,10.4787,8.2724,0.028034
+Ghana,2022,Non-life,insurer,Quality,gross_premium,GHS,85.5028,10.3359,8.2724,0.027652
+Ghana,2022,Non-life,insurer,Sunu (formerly Equity Assurance),gross_premium,GHS,83.7402,10.1228,8.2724,0.027082
+Ghana,2022,Non-life,insurer,Provident,gross_premium,GHS,70.113,8.4755,8.2724,0.022675
+Ghana,2022,Non-life,insurer,Allianz Insurance (to 2024),gross_premium,GHS,66.5752,8.0479,8.2724,0.021531
+Ghana,2022,Non-life,insurer,Donewell,gross_premium,GHS,63.1763,7.637,8.2724,0.020432
+Ghana,2022,Non-life,insurer,Serene,gross_premium,GHS,60.4261,7.3045,8.2724,0.019542
+Ghana,2022,Non-life,insurer,Priority,gross_premium,GHS,48.2009,5.8267,8.2724,0.015588
+Ghana,2022,Non-life,insurer,Imperial General,gross_premium,GHS,38.7866,4.6887,8.2724,0.012544
+Ghana,2022,Non-life,insurer,Millennium,gross_premium,GHS,38.6489,4.672,8.2724,0.012499
+Ghana,2022,Non-life,insurer,Coronation (formerly Wapic),gross_premium,GHS,32.1995,3.8924,8.2724,0.010413
+Ghana,2022,Non-life,insurer,Unique,gross_premium,GHS,32.007,3.8691,8.2724,0.010351
+Ghana,2022,Non-life,insurer,Loyalty,gross_premium,GHS,30.3557,3.6695,8.2724,0.009817
+Ghana,2022,Non-life,insurer,NSIA Ghana,gross_premium,GHS,29.0568,3.5125,8.2724,0.009397
+Ghana,2022,Non-life,insurer,Best Assurance,gross_premium,GHS,8.8256,1.0669,8.2724,0.002854
+Ghana,2022,Non-life,insurer,Bedrock,gross_premium,GHS,1.9942,0.2411,8.2724,0.000645
+Ghana,2022,Life,class,Individual life,gross_premium,GHS,2577.0518,311.5241,8.2724,
+Ghana,2022,Life,class,Group life,gross_premium,GHS,219.688,26.5567,8.2724,
+Ghana,2022,Life,class,Other approved products and microinsurance,gross_premium,GHS,146.0749,17.6581,8.2724,
+Ghana,2022,Life,class,Credit life,gross_premium,GHS,106.1836,12.8359,8.2724,
+Ghana,2022,Life,class,Annuities,gross_premium,GHS,1.2671,0.1532,8.2724,
+Ghana,2022,Life,total,Total,gross_premium,GHS,3050.2654,368.728,8.2724,
+Ghana,2022,Life,insurer,Enterprise Life,gross_premium,GHS,722.2428,87.3075,8.2724,0.23678
+Ghana,2022,Life,insurer,SIC Life,gross_premium,GHS,541.3332,65.4385,8.2724,0.177471
+Ghana,2022,Life,insurer,StarLife,gross_premium,GHS,537.9001,65.0235,8.2724,0.176345
+Ghana,2022,Life,insurer,Prudential Life Ghana,gross_premium,GHS,300.4371,36.318,8.2724,0.098495
+Ghana,2022,Life,insurer,Glico Life,gross_premium,GHS,207.661,25.1029,8.2724,0.06808
+Ghana,2022,Life,insurer,miLife (formerly UT Life),gross_premium,GHS,203.2068,24.5644,8.2724,0.066619
+Ghana,2022,Life,insurer,Old Mutual Life Ghana,gross_premium,GHS,123.7624,14.9609,8.2724,0.040574
+Ghana,2022,Life,insurer,Emple Life (formerly Metropolitan Life),gross_premium,GHS,110.4979,13.3574,8.2724,0.036226
+Ghana,2022,Life,insurer,Allianz Life (to 2024),gross_premium,GHS,71.2488,8.6128,8.2724,0.023358
+Ghana,2022,Life,insurer,Ghana Union Assurance Life,gross_premium,GHS,61.504,7.4348,8.2724,0.020163
+Ghana,2022,Life,insurer,"SanlamAllianz Life (formerly Saham, Sanlam)",gross_premium,GHS,61.3958,7.4218,8.2724,0.020128
+Ghana,2022,Life,insurer,Hollard Life,gross_premium,GHS,38.1802,4.6154,8.2724,0.012517
+Ghana,2022,Life,insurer,Quality Life,gross_premium,GHS,29.052,3.5119,8.2724,0.009524
+Ghana,2022,Life,insurer,Pinnacle Life (formerly Donewell Life),gross_premium,GHS,26.2225,3.1699,8.2724,0.008597
+Ghana,2022,Life,insurer,Vanguard Life,gross_premium,GHS,9.1874,1.1106,8.2724,0.003012
+Ghana,2022,Life,insurer,First Insurance,gross_premium,GHS,4.6293,0.5596,8.2724,0.001518
+Ghana,2022,Life,insurer,Aster Life (formerly GN Life),gross_premium,GHS,1.8039,0.2181,8.2724,0.000591
+Ghana,2023,Non-life,class,Motor,gross_premium,GHS,1817.8747,164.9553,11.020408,
+Ghana,2023,Non-life,class,Fire and property,gross_premium,GHS,1276.1825,115.8017,11.020408,
+Ghana,2023,Non-life,class,Engineering,gross_premium,GHS,287.6046,26.0975,11.020408,
+Ghana,2023,Non-life,class,"Liability, indemnity and workers' compensation",gross_premium,GHS,277.1169,25.1458,11.020408,
+Ghana,2023,Non-life,class,Marine and aviation,gross_premium,GHS,214.7407,19.4857,11.020408,
+Ghana,2023,Non-life,class,"Accident, travel, health and medical",gross_premium,GHS,158.2162,14.3567,11.020408,
+Ghana,2023,Non-life,class,Bonds and financial guarantees,gross_premium,GHS,155.3667,14.0981,11.020408,
+Ghana,2023,Non-life,class,Other and microinsurance,gross_premium,GHS,36.9495,3.3528,11.020408,
+Ghana,2023,Non-life,total,Total,gross_premium,GHS,4224.0519,383.2936,11.020408,
+Ghana,2023,Non-life,insurer,Enterprise,gross_premium,GHS,567.2795,51.4754,11.020408,0.134297
+Ghana,2023,Non-life,insurer,Star Assurance,gross_premium,GHS,434.1212,39.3925,11.020408,0.102774
+Ghana,2023,Non-life,insurer,SIC Insurance,gross_premium,GHS,428.5402,38.8861,11.020408,0.101452
+Ghana,2023,Non-life,insurer,Hollard,gross_premium,GHS,370.1144,33.5845,11.020408,0.087621
+Ghana,2023,Non-life,insurer,Glico General,gross_premium,GHS,353.8017,32.1042,11.020408,0.083759
+Ghana,2023,Non-life,insurer,Vanguard Assurance,gross_premium,GHS,278.0363,25.2292,11.020408,0.065822
+Ghana,2023,Non-life,insurer,Ghana Union Assurance,gross_premium,GHS,254.0441,23.0522,11.020408,0.060142
+Ghana,2023,Non-life,insurer,Activa,gross_premium,GHS,215.0842,19.5169,11.020408,0.050919
+Ghana,2023,Non-life,insurer,Phoenix,gross_premium,GHS,150.3342,13.6414,11.020408,0.03559
+Ghana,2023,Non-life,insurer,Prime,gross_premium,GHS,118.8124,10.7811,11.020408,0.028128
+Ghana,2023,Non-life,insurer,Quality,gross_premium,GHS,118.3885,10.7427,11.020408,0.028027
+Ghana,2023,Non-life,insurer,Sunu (formerly Equity Assurance),gross_premium,GHS,106.7398,9.6856,11.020408,0.02527
+Ghana,2023,Non-life,insurer,"SanlamAllianz Insurance (formerly Saham, Sanlam)",gross_premium,GHS,101.5108,9.2112,11.020408,0.024032
+Ghana,2023,Non-life,insurer,Provident,gross_premium,GHS,93.1854,8.4557,11.020408,0.022061
+Ghana,2023,Non-life,insurer,Serene,gross_premium,GHS,91.9962,8.3478,11.020408,0.021779
+Ghana,2023,Non-life,insurer,Donewell,gross_premium,GHS,81.6155,7.4059,11.020408,0.019322
+Ghana,2023,Non-life,insurer,Allianz Insurance (to 2024),gross_premium,GHS,80.7814,7.3302,11.020408,0.019124
+Ghana,2023,Non-life,insurer,Imperial General,gross_premium,GHS,66.8879,6.0695,11.020408,0.015835
+Ghana,2023,Non-life,insurer,Priority,gross_premium,GHS,64.8225,5.882,11.020408,0.015346
+Ghana,2023,Non-life,insurer,Millennium,gross_premium,GHS,56.3104,5.1096,11.020408,0.013331
+Ghana,2023,Non-life,insurer,Coronation (formerly Wapic),gross_premium,GHS,55.7578,5.0595,11.020408,0.0132
+Ghana,2023,Non-life,insurer,Loyalty,gross_premium,GHS,50.2652,4.5611,11.020408,0.0119
+Ghana,2023,Non-life,insurer,Unique,gross_premium,GHS,43.5454,3.9513,11.020408,0.010309
+Ghana,2023,Non-life,insurer,NSIA Ghana,gross_premium,GHS,35.6128,3.2315,11.020408,0.008431
+Ghana,2023,Non-life,insurer,Bedrock,gross_premium,GHS,5.9204,0.5372,11.020408,0.001402
+Ghana,2023,Non-life,insurer,Best Assurance,gross_premium,GHS,0.544,0.0494,11.020408,0.000129
+Ghana,2023,Life,class,Individual life,gross_premium,GHS,3222.1942,292.3843,11.020408,
+Ghana,2023,Life,class,Group life,gross_premium,GHS,338.0725,30.6769,11.020408,
+Ghana,2023,Life,class,Other approved products and microinsurance,gross_premium,GHS,164.6986,14.9449,11.020408,
+Ghana,2023,Life,class,Credit life,gross_premium,GHS,113.387,10.2888,11.020408,
+Ghana,2023,Life,class,Annuities,gross_premium,GHS,0.3629,0.0329,11.020408,
+Ghana,2023,Life,total,Total,gross_premium,GHS,3838.7152,348.3279,11.020408,
+Ghana,2023,Life,insurer,Enterprise Life,gross_premium,GHS,889.3328,80.6987,11.020408,0.231675
+Ghana,2023,Life,insurer,StarLife,gross_premium,GHS,676.367,61.374,11.020408,0.176196
+Ghana,2023,Life,insurer,SIC Life,gross_premium,GHS,656.0919,59.5343,11.020408,0.170914
+Ghana,2023,Life,insurer,Prudential Life Ghana,gross_premium,GHS,412.1489,37.3987,11.020408,0.107366
+Ghana,2023,Life,insurer,miLife (formerly UT Life),gross_premium,GHS,296.8758,26.9387,11.020408,0.077337
+Ghana,2023,Life,insurer,Glico Life,gross_premium,GHS,265.1686,24.0616,11.020408,0.069077
+Ghana,2023,Life,insurer,Old Mutual Life Ghana,gross_premium,GHS,159.9384,14.5129,11.020408,0.041665
+Ghana,2023,Life,insurer,"SanlamAllianz Life (formerly Saham, Sanlam)",gross_premium,GHS,115.2502,10.4579,11.020408,0.030023
+Ghana,2023,Life,insurer,Allianz Life (to 2024),gross_premium,GHS,92.585,8.4012,11.020408,0.024119
+Ghana,2023,Life,insurer,Emple Life (formerly Metropolitan Life),gross_premium,GHS,79.0415,7.1723,11.020408,0.020591
+Ghana,2023,Life,insurer,Impact Life,gross_premium,GHS,60.0025,5.4447,11.020408,0.015631
+Ghana,2023,Life,insurer,Hollard Life,gross_premium,GHS,48.5206,4.4028,11.020408,0.01264
+Ghana,2023,Life,insurer,Quality Life,gross_premium,GHS,36.4316,3.3058,11.020408,0.009491
+Ghana,2023,Life,insurer,Pinnacle Life (formerly Donewell Life),gross_premium,GHS,31.3933,2.8487,11.020408,0.008178
+Ghana,2023,Life,insurer,Vanguard Life,gross_premium,GHS,15.2886,1.3873,11.020408,0.003983
+Ghana,2023,Life,insurer,First Insurance,gross_premium,GHS,3.2415,0.2941,11.020408,0.000844
+Ghana,2023,Life,insurer,Aster Life (formerly GN Life),gross_premium,GHS,1.0369,0.0941,11.020408,0.00027
+Ghana,2024,Non-life,class,Motor,insurance_revenue,GHS,2028.3297,143.022,14.181942,
+Ghana,2024,Non-life,class,Fire and property,insurance_revenue,GHS,1567.6137,110.5359,14.181942,
+Ghana,2024,Non-life,class,Engineering,insurance_revenue,GHS,375.4772,26.4757,14.181942,
+Ghana,2024,Non-life,class,Bonds and financial guarantees,insurance_revenue,GHS,300.9679,21.2219,14.181942,
+Ghana,2024,Non-life,class,"Accident, travel, health and medical",insurance_revenue,GHS,284.7922,20.0813,14.181942,
+Ghana,2024,Non-life,class,Marine and aviation,insurance_revenue,GHS,249.2761,17.577,14.181942,
+Ghana,2024,Non-life,class,"Liability, indemnity and workers' compensation",insurance_revenue,GHS,244.5339,17.2426,14.181942,
+Ghana,2024,Non-life,class,Agriculture,insurance_revenue,GHS,2.5001,0.1763,14.181942,
+Ghana,2024,Non-life,class,Other and microinsurance,insurance_revenue,GHS,0.0,0.0,14.181942,
+Ghana,2024,Non-life,total,Total,insurance_revenue,GHS,5053.4907,356.3328,14.181942,
+Ghana,2024,Non-life,insurer,Enterprise,insurance_revenue,GHS,688.2546,48.5303,14.181942,0.136194
+Ghana,2024,Non-life,insurer,Star Assurance,insurance_revenue,GHS,513.4068,36.2014,14.181942,0.101594
+Ghana,2024,Non-life,insurer,SIC Insurance,insurance_revenue,GHS,513.0696,36.1777,14.181942,0.101528
+Ghana,2024,Non-life,insurer,Glico General,insurance_revenue,GHS,490.3162,34.5733,14.181942,0.097025
+Ghana,2024,Non-life,insurer,Hollard,insurance_revenue,GHS,448.3807,31.6163,14.181942,0.088727
+Ghana,2024,Non-life,insurer,Ghana Union Assurance,insurance_revenue,GHS,388.8112,27.4159,14.181942,0.076939
+Ghana,2024,Non-life,insurer,Vanguard Assurance,insurance_revenue,GHS,314.6126,22.184,14.181942,0.062256
+Ghana,2024,Non-life,insurer,Activa,insurance_revenue,GHS,250.4153,17.6573,14.181942,0.049553
+Ghana,2024,Non-life,insurer,"SanlamAllianz Insurance (formerly Saham, Sanlam)",insurance_revenue,GHS,191.6819,13.5159,14.181942,0.037931
+Ghana,2024,Non-life,insurer,Phoenix,insurance_revenue,GHS,173.3184,12.2211,14.181942,0.034297
+Ghana,2024,Non-life,insurer,Prime,insurance_revenue,GHS,167.0397,11.7783,14.181942,0.033054
+Ghana,2024,Non-life,insurer,Sunu (formerly Equity Assurance),insurance_revenue,GHS,123.3307,8.6963,14.181942,0.024405
+Ghana,2024,Non-life,insurer,Provident,insurance_revenue,GHS,112.8909,7.9602,14.181942,0.022339
+Ghana,2024,Non-life,insurer,Quality,insurance_revenue,GHS,107.4924,7.5795,14.181942,0.021271
+Ghana,2024,Non-life,insurer,Serene,insurance_revenue,GHS,105.318,7.4262,14.181942,0.020841
+Ghana,2024,Non-life,insurer,Donewell,insurance_revenue,GHS,88.8704,6.2664,14.181942,0.017586
+Ghana,2024,Non-life,insurer,Coronation (formerly Wapic),insurance_revenue,GHS,73.8333,5.2061,14.181942,0.01461
+Ghana,2024,Non-life,insurer,Priority,insurance_revenue,GHS,72.2567,5.095,14.181942,0.014298
+Ghana,2024,Non-life,insurer,Imperial General,insurance_revenue,GHS,67.303,4.7457,14.181942,0.013318
+Ghana,2024,Non-life,insurer,Loyalty,insurance_revenue,GHS,56.8661,4.0098,14.181942,0.011253
+Ghana,2024,Non-life,insurer,Unique,insurance_revenue,GHS,53.0223,3.7387,14.181942,0.010492
+Ghana,2024,Non-life,insurer,NSIA Ghana,insurance_revenue,GHS,41.0028,2.8912,14.181942,0.008114
+Ghana,2024,Non-life,insurer,Bedrock,insurance_revenue,GHS,8.7715,0.6185,14.181942,0.001736
+Ghana,2024,Non-life,insurer,Best Assurance,insurance_revenue,GHS,3.2256,0.2274,14.181942,0.000638
+Ghana,2024,Life,class,Individual life,insurance_revenue,GHS,1662.7644,117.2452,14.181942,
+Ghana,2024,Life,class,Group life,insurance_revenue,GHS,360.5353,25.4221,14.181942,
+Ghana,2024,Life,class,Credit life,insurance_revenue,GHS,191.8457,13.5275,14.181942,
+Ghana,2024,Life,class,Other approved products and microinsurance,insurance_revenue,GHS,62.0242,4.3735,14.181942,
+Ghana,2024,Life,class,Annuities,insurance_revenue,GHS,0.0,0.0,14.181942,
+Ghana,2024,Life,total,Total,insurance_revenue,GHS,2277.1696,160.5682,14.181942,
+Ghana,2024,Life,insurer,Enterprise Life,insurance_revenue,GHS,822.6,58.0033,14.181942,0.361238
+Ghana,2024,Life,insurer,StarLife,insurance_revenue,GHS,345.2764,24.3462,14.181942,0.151625
+Ghana,2024,Life,insurer,Prudential Life Ghana,insurance_revenue,GHS,344.3193,24.2787,14.181942,0.151205
+Ghana,2024,Life,insurer,"SanlamAllianz Life (formerly Saham, Sanlam)",insurance_revenue,GHS,234.4838,16.534,14.181942,0.102972
+Ghana,2024,Life,insurer,miLife (formerly UT Life),insurance_revenue,GHS,156.0037,11.0002,14.181942,0.068508
+Ghana,2024,Life,insurer,Old Mutual Life Ghana,insurance_revenue,GHS,118.3148,8.3426,14.181942,0.051957
+Ghana,2024,Life,insurer,Glico Life,insurance_revenue,GHS,117.1429,8.26,14.181942,0.051442
+Ghana,2024,Life,insurer,Emple Life (formerly Metropolitan Life),insurance_revenue,GHS,50.0517,3.5293,14.181942,0.02198
+Ghana,2024,Life,insurer,Impact Life,insurance_revenue,GHS,30.4454,2.1468,14.181942,0.01337
+Ghana,2024,Life,insurer,Quality Life,insurance_revenue,GHS,29.4437,2.0761,14.181942,0.01293
+Ghana,2024,Life,insurer,Pinnacle Life (formerly Donewell Life),insurance_revenue,GHS,25.6119,1.806,14.181942,0.011247
+Ghana,2024,Life,insurer,First Insurance,insurance_revenue,GHS,3.4761,0.2451,14.181942,0.001527
+Ghana,2025,Non-life,class,Motor,insurance_revenue,GHS,2441.1833,194.4109,12.556825,
+Ghana,2025,Non-life,class,Fire and property,insurance_revenue,GHS,1843.5292,146.8149,12.556825,
+Ghana,2025,Non-life,class,Bonds and financial guarantees,insurance_revenue,GHS,395.2438,31.4764,12.556825,
+Ghana,2025,Non-life,class,Marine and aviation,insurance_revenue,GHS,327.2222,26.0593,12.556825,
+Ghana,2025,Non-life,class,Engineering,insurance_revenue,GHS,311.765,24.8283,12.556825,
+Ghana,2025,Non-life,class,"Accident, travel, health and medical",insurance_revenue,GHS,293.0079,23.3346,12.556825,
+Ghana,2025,Non-life,class,"Liability, indemnity and workers' compensation",insurance_revenue,GHS,276.2735,22.0019,12.556825,
+Ghana,2025,Non-life,class,Agriculture,insurance_revenue,GHS,4.6365,0.3692,12.556825,
+Ghana,2025,Non-life,total,Total,insurance_revenue,GHS,5892.8615,469.2955,12.556825,
+Ghana,2025,Non-life,insurer,Enterprise,insurance_revenue,GHS,802.7509,63.9294,12.556825,0.136224
+Ghana,2025,Non-life,insurer,SIC Insurance,insurance_revenue,GHS,598.4951,47.6629,12.556825,0.101563
+Ghana,2025,Non-life,insurer,Star Assurance,insurance_revenue,GHS,595.6659,47.4376,12.556825,0.101083
+Ghana,2025,Non-life,insurer,Glico General,insurance_revenue,GHS,577.178,45.9653,12.556825,0.097945
+Ghana,2025,Non-life,insurer,Hollard,insurance_revenue,GHS,556.8522,44.3466,12.556825,0.094496
+Ghana,2025,Non-life,insurer,Ghana Union Assurance,insurance_revenue,GHS,487.2593,38.8043,12.556825,0.082686
+Ghana,2025,Non-life,insurer,Vanguard Assurance,insurance_revenue,GHS,426.4691,33.9631,12.556825,0.07237
+Ghana,2025,Non-life,insurer,Phoenix,insurance_revenue,GHS,232.929,18.55,12.556825,0.039527
+Ghana,2025,Non-life,insurer,"SanlamAllianz Insurance (formerly Saham, Sanlam)",insurance_revenue,GHS,215.813,17.1869,12.556825,0.036623
+Ghana,2025,Non-life,insurer,Prime,insurance_revenue,GHS,173.6422,13.8285,12.556825,0.029467
+Ghana,2025,Non-life,insurer,Activa,insurance_revenue,GHS,166.4268,13.2539,12.556825,0.028242
+Ghana,2025,Non-life,insurer,Provident,insurance_revenue,GHS,145.9572,11.6237,12.556825,0.024768
+Ghana,2025,Non-life,insurer,Sunu (formerly Equity Assurance),insurance_revenue,GHS,141.0872,11.2359,12.556825,0.023942
+Ghana,2025,Non-life,insurer,Serene,insurance_revenue,GHS,122.1762,9.7299,12.556825,0.020733
+Ghana,2025,Non-life,insurer,Priority,insurance_revenue,GHS,107.4228,8.5549,12.556825,0.018229
+Ghana,2025,Non-life,insurer,Coronation (formerly Wapic),insurance_revenue,GHS,105.8417,8.429,12.556825,0.017961
+Ghana,2025,Non-life,insurer,Donewell,insurance_revenue,GHS,92.9416,7.4017,12.556825,0.015772
+Ghana,2025,Non-life,insurer,Imperial General,insurance_revenue,GHS,91.0387,7.2501,12.556825,0.015449
+Ghana,2025,Non-life,insurer,Loyalty,insurance_revenue,GHS,68.1307,5.4258,12.556825,0.011562
+Ghana,2025,Non-life,insurer,Unique,insurance_revenue,GHS,58.7775,4.6809,12.556825,0.009974
+Ghana,2025,Non-life,insurer,Millennium,insurance_revenue,GHS,52.7906,4.2041,12.556825,0.008958
+Ghana,2025,Non-life,insurer,NSIA Ghana,insurance_revenue,GHS,45.2084,3.6003,12.556825,0.007672
+Ghana,2025,Non-life,insurer,Best Assurance,insurance_revenue,GHS,15.4627,1.2314,12.556825,0.002624
+Ghana,2025,Non-life,insurer,Bedrock,insurance_revenue,GHS,12.5447,0.999,12.556825,0.002129
+Ghana,2025,Life,class,Individual life,insurance_revenue,GHS,2119.8992,168.8245,12.556825,
+Ghana,2025,Life,class,Group life,insurance_revenue,GHS,571.4928,45.5125,12.556825,
+Ghana,2025,Life,class,Other approved products and microinsurance,insurance_revenue,GHS,187.5612,14.937,12.556825,
+Ghana,2025,Life,class,Credit life,insurance_revenue,GHS,182.1268,14.5042,12.556825,
+Ghana,2025,Life,total,Total,insurance_revenue,GHS,3061.08,243.7782,12.556825,
+Ghana,2025,Life,insurer,Enterprise Life,insurance_revenue,GHS,753.5958,60.0148,12.556825,0.246186
+Ghana,2025,Life,insurer,StarLife,insurance_revenue,GHS,621.9807,49.5333,12.556825,0.20319
+Ghana,2025,Life,insurer,Prudential Life Ghana,insurance_revenue,GHS,426.922,33.9992,12.556825,0.139468
+Ghana,2025,Life,insurer,"SanlamAllianz Life (formerly Saham, Sanlam)",insurance_revenue,GHS,311.3401,24.7945,12.556825,0.101709
+Ghana,2025,Life,insurer,SIC Life,insurance_revenue,GHS,229.0042,18.2374,12.556825,0.074812
+Ghana,2025,Life,insurer,miLife (formerly UT Life),insurance_revenue,GHS,228.1533,18.1697,12.556825,0.074534
+Ghana,2025,Life,insurer,Glico Life,insurance_revenue,GHS,155.5985,12.3915,12.556825,0.050831
+Ghana,2025,Life,insurer,Old Mutual Life Ghana,insurance_revenue,GHS,137.8116,10.975,12.556825,0.045021
+Ghana,2025,Life,insurer,Emple Life (formerly Metropolitan Life),insurance_revenue,GHS,58.8407,4.686,12.556825,0.019222
+Ghana,2025,Life,insurer,Impact Life,insurance_revenue,GHS,50.0494,3.9858,12.556825,0.01635
+Ghana,2025,Life,insurer,Pinnacle Life (formerly Donewell Life),insurance_revenue,GHS,48.3896,3.8536,12.556825,0.015808
+Ghana,2025,Life,insurer,Quality Life,insurance_revenue,GHS,36.4246,2.9008,12.556825,0.011899
+Ghana,2025,Life,insurer,First Insurance,insurance_revenue,GHS,2.9694,0.2365,12.556825,0.00097

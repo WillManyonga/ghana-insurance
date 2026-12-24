@@ -4,6 +4,8 @@ Ghana's life and non-life insurers, from the quarterly returns published by the 
 
 **Explorer:** https://claude.ai/artifact/LuV5uZM7qyncQBAEDCDgkd
 
+**Country profile:** [COUNTRY_PROFILE.md](COUNTRY_PROFILE.md) has the main indicators, premium by class and every insurer's premium for the latest two years, in local currency and US dollars. The explorer's Country profile page shows the same for every year, and `data/processed/country_profile.csv` holds the table. Rebuild with `python tools/country_profile.py`.
+
 ## What is here
 
 NIC's market report workbooks for Q3 2026 (life and non-life). Each holds one sheet per quarter since Q1 2013, by insurer: premium, claims or benefits, expenses, commission, assets, and from 2021 premium by class, investment income and profit. The 2020 annual report adds market premium for 2010 to 2012 and profit by insurer for 2016 to 2020.
